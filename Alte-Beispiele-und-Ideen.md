@@ -18,7 +18,7 @@
   * https://www.youtube.com/watch?v=ovJcsL7vyrk&ab_channel=Veritasium (Wichtig Beispiel)
     *  Dieses Beispiel beschäftigt sich mit dem Thema Bevölkerung und der logistischen Gleichung. Der Presenter verfügt über eine grafische Benutzeroberfläche, die die logistische Gleichung beschreibt. die Git-Hub link für seine Arbeit ist (https://github.com/jonnyhyman/Chaos) ![](https://github.com/jonnyhyman/Chaos/blob/master/images/logistic-interactive.png)
 ## Lösungsvorschläge:
-###  Ein interaktives Tutorial mit jupyter notebook:
+###  1- Ein interaktives Tutorial mit jupyter notebook:
   * Das erstellte Notebook kann in WebBrowser sichtbar sein
   * Bereitstellung auf Internet mit [Github](https://github.com/RedCloud2/logistische_Gleichung/) und [nbViewer](https://nbviewer.jupyter.org/) oder [Binder](https://mybinder.org/)
   * Zusammenarbeit auf einem Notebook mit [Google Colab](https://colab.research.google.com/notebooks/intro.ipynb?utm_source=scs-index) oder [Kaggel](https://www.kaggle.com/)
@@ -32,5 +32,5 @@
  ![Animation](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/animation.JPG)
   * Interactive Grafik (Toggel Box, Checkbox, Slider und noch mehr) [ipywidgets](https://ipywidgets.readthedocs.io/en/stable/) \
  ![Widgets](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/widgets.JPG)
-###  Eine graphische Benutzeroberfläche:
+###  2- Eine graphische Benutzeroberfläche:
  
