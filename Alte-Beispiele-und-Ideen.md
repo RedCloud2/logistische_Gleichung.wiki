@@ -22,8 +22,13 @@
   * Das erstellte Notebook kann in WebBrowser sichtbar sein
   * Bereitstellung auf Internet mit [Github](https://github.com/RedCloud2/logistische_Gleichung/) und [nbViewer](https://nbviewer.jupyter.org/) oder [Binder](https://mybinder.org/)
   * Zusammenarbeit auf einem Notebook mit [Google Colab](https://colab.research.google.com/notebooks/intro.ipynb?utm_source=scs-index) oder [Kaggel](https://www.kaggle.com/)
-  * Für Rechnen mit Vektoren und Matrizen [numpy](https://numpy.org/) ![numpy](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/numpy.JPG)
-  * Symbolische Mathematik [sympy](https://www.sympy.org/en/index.html)
-  * Datenvisualisierung [matplotlib](https://matplotlib.org/)
-  * Animierte Grafik mit [matplotlib.animation](https://matplotlib.org/3.3.3/api/animation_api.html)
-  * Interactive Grafik (Toggel Box, Checkbox, Slider und noch mehr) [ipywidgets](https://ipywidgets.readthedocs.io/en/stable/)
+  * Für Rechnen mit Vektoren und Matrizen [numpy](https://numpy.org/) \
+ ![numpy](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/numpy.JPG)
+  * Symbolische Mathematik [sympy](https://www.sympy.org/en/index.html) \
+ ![sympy](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/sympy.JPG)
+  * Datenvisualisierung [matplotlib](https://matplotlib.org/) \
+ ![Matplotlib](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/matplot.JPG)
+  * Animierte Grafik mit [matplotlib.animation](https://matplotlib.org/3.3.3/api/animation_api.html) \
+ ![Animation](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/animation.JPG)
+  * Interactive Grafik (Toggel Box, Checkbox, Slider und noch mehr) [ipywidgets](https://ipywidgets.readthedocs.io/en/stable/) \
+ ![Widgets](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/widgets.JPG)
