@@ -32,3 +32,5 @@
  ![Animation](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/animation.JPG)
   * Interactive Grafik (Toggel Box, Checkbox, Slider und noch mehr) [ipywidgets](https://ipywidgets.readthedocs.io/en/stable/) \
  ![Widgets](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/widgets.JPG)
+###  Eine graphische Benutzeroberfläche:
+ 
