@@ -55,3 +55,8 @@ Die horizontale Achse gibt den Wert des Parameters *a* an und die vertikale Achs
 ![Feigenbaum Diagram](https://upload.wikimedia.org/wikipedia/commons/7/7d/LogisticMap_BifurcationDiagram.png "Feigenbaum")
 
 Die logistische Gleichung wird neben den Einsatz in der Biologie, für die Beschreibung von chaotischen Systemen genutzt.
+
+
+FEIGENBAUM ERKLÄREN
+
+GEOMETRISCHE ERKLÄRUNG
