@@ -52,6 +52,6 @@ Der Populationswert zum Zeitpunkt t=0 beschreibt den Anfangswert der Populations
 
 Das Feigenbaum-Diagramm fast die Beobachtungen für eine Folge *x<sub>n</sub>* zusammen.  
 Die horizontale Achse gibt den Wert des Parameters *a* an und die vertikale Achse die Häufungspunkte.  
-![Feigenbaum Diagram](https://de.wikipedia.org/wiki/Datei:LogisticMap_BifurcationDiagram.png "Feigenbaum")
+![Feigenbaum Diagram](https://upload.wikimedia.org/wikipedia/commons/7/7d/LogisticMap_BifurcationDiagram.png "Feigenbaum")
 
 Die logistische Gleichung wird neben den Einsatz in der Biologie, für die Beschreibung von chaotischen Systemen genutzt.
