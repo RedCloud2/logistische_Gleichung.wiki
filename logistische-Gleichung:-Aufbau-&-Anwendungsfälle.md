@@ -23,13 +23,13 @@ Mit steigender Anzahl der Population wächst der Ressourcenkampf.
 => *k* muss abhängig von x<sub>n</sub> sein  
 => k~(1-x<sub>n</sub>)  
 
-Die Proportionalität wird mit dem Faktor *a* beschrieben.  
-k=a*(1-x<sub>n</sub>)  
+Die Proportionalität wird mit dem Faktor *r* beschrieben.  
+k=r*(1-x<sub>n</sub>)  
 
-Dabei ist *a* abhängig von der Sterbe-/Fortpflanzungsrate.  
+Dabei ist *r* abhängig von der Sterbe-/Fortpflanzungsrate.  
 
 Den Ausdruck jetzt in die Formel X<sub>n+1</sub>=k*X<sub>n</sub> eingesetzt:  
-X<sub>n+1</sub>=a*X<sub>n</sub>*(1-X<sub>n</sub>)  
+X<sub>n+1</sub>=r*X<sub>n</sub>*(1-X<sub>n</sub>)  
 
 Damit haben wir die logistische Gleichung
 ## Aufbau
@@ -39,19 +39,20 @@ Der Aufbau der logistischen Gleichung wird anhand des Populationswachstums erkl�
 x<sub>n</sub> beschreibt den Anteil der Population von der Maximalen und liegt dadurch im Intervall [0;1].  
 Der Populationswert zum Zeitpunkt t=0 beschreibt den Anfangswert der Populations (zum Zeitpunkt der Messung).  
 
-*a* entscheidet über den langwierigen Populationsverlauf:  
-1. a<1: Das System läuft gegen null. Die Population wird aussterben.
-2. 1<a<3: Das System stabilisiert sich auf einen Fixpunkt. Ab einen gewissen Zeitpunkt ist das System konstant. Es Sterben so viele, wie neu geboren werden.  
-3. 3<a<3.57: Das System wiederholt sich Periodisch.
-4. 3.57<a<4: Im System bricht Chaos aus und das System verfolgt keine erkennbare Periode mehr. Kleinste Änderungen am System (von a) haben große Auswirkung auf das Ergebnis
-5. a>4: Das System verlässt den Intervall [0;1] => nicht relevant (würde in der realen Welt nicht vorkommen)
+*r* entscheidet über den langwierigen Populationsverlauf:  
+1. r<1: Das System läuft gegen null. Die Population wird aussterben.
+2. 1<r<3: Das System stabilisiert sich auf einen Fixpunkt. Ab einen gewissen Zeitpunkt ist das System konstant. Es Sterben so viele, wie neu geboren werden.  
+3. 3<r<3.57: Das System wiederholt sich Periodisch.
+4. 3.57<r<4: Im System bricht Chaos aus und das System verfolgt keine erkennbare Periode mehr. Kleinste Änderungen am System (von r) haben große Auswirkung auf das Ergebnis
+5. r>4: Das System verlässt den Intervall [0;1] => nicht relevant (würde in der realen Welt nicht vorkommen)
 
-=> a liegt im Intervall [0;4]
+=> r liegt im Intervall [0;4]
 
 [Graphische Darstellung](https://www.geogebra.org/m/yakXqkYh "Graphische Darstellung")
 
-Das Feigenbaum-Diagramm fast die Beobachtungen für eine Folge *x<sub>n</sub>* zusammen.  
-Die horizontale Achse gibt den Wert des Parameters *a* an und die vertikale Achse die Häufungspunkte.  
+Das Feigenbaum-Diagramm fasst die Beobachtungen für eine Folge *x<sub>n</sub>* zusammen.  
+Die horizontale Achse gibt den Wert des Parameters *r* an und die vertikale Achse die Häufungspunkte. 
+Es wird für einen Startwert *x<sub>0</sub>* ein Wert *r* ausgewählt, unabhängig vom Startwert wird die 
 ![Feigenbaum Diagram](https://upload.wikimedia.org/wikipedia/commons/7/7d/LogisticMap_BifurcationDiagram.png "Feigenbaum")
 
 Die logistische Gleichung wird neben den Einsatz in der Biologie, für die Beschreibung von chaotischen Systemen genutzt.
