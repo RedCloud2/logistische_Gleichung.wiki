@@ -48,16 +48,36 @@ Der Populationswert zum Zeitpunkt t=0 beschreibt den Anfangswert der Populations
 
 => r liegt im Intervall [0;4]
 
-[Graphische Darstellung](https://www.geogebra.org/m/yakXqkYh "Graphische Darstellung")
+## Feigenbaum-Diagramm
 
 Das Feigenbaum-Diagramm fasst die Beobachtungen für eine Folge *x<sub>n</sub>* zusammen.  
 Die horizontale Achse gibt den Wert des Parameters *r* an und die vertikale Achse die Häufungspunkte. 
-Es wird für einen Startwert *x<sub>0</sub>* ein Wert *r* ausgewählt, unabhängig vom Startwert wird die 
+Es wird für einen Startwert *x<sub>0</sub>* ein Wert *r* ausgewählt, unabhängig vom Startwert die Funktion nach mehreren Iterationen gleich verlaufen. 
+Wie oben beschrieben wird die Funktion für r<1 gegen *0* laufen. Deswegen zeigt das Feigenbaum-Diagramm nur den Verlauf im Intervall [1;4].  
+Im Intervall 1<r<3 läuft die Funktion gegen einen Grenzwert.  
+=> x<sub>n+1</sub>=x<sub>n</sub>  
+Dadurch ergeben sich folgende Lösungen:  
+[1] x<sub>n</sub> = 0 
+[2] 
+x<sub>n+1</sub>=r*x<sub>n</sub>*(1-x<sub>n</sub>)  
+1=r*(1-x<sub>n</sub>)  
+1=r-r*x<sub>n</sub>  
+r*x<sub>n</sub>+1=r  
+x<sub>n</sub>=(r-1)/r
+
+Für jeden Wert von r im Intervall [1;3] zeigt das Feigenbaum Diagramm den Grenzwert an.  
+
+Die Werte, welche sich Periodisch wiederholen, sind aus dem Diagramm erkennbar, dabei ist aber die Reinfolge der Werte nicht erkennbar.
+
+Für r-Werte über 3.57 bricht das Chaos aus, ab diesen Zeitpunkt verändern kleinste Änderungen von r das System so stark, dass Rückschlüsse auf den r-Wert schwerfallen.  
 ![Feigenbaum Diagram](https://upload.wikimedia.org/wikipedia/commons/7/7d/LogisticMap_BifurcationDiagram.png "Feigenbaum")
 
 Die logistische Gleichung wird neben den Einsatz in der Biologie, für die Beschreibung von chaotischen Systemen genutzt.
 
+++Geometrische Erklärung
 
-FEIGENBAUM ERKLÄREN
+Durch das Unformen der logistischen Gleichung, ergibt eine nach unten geöffnete Parabel:  
+X<sub>n+1</sub>=r*X<sub>n</sub>*(1-X<sub>n</sub>)  
+X<sub>n+1</sub>=r*X<sub>n</sub>-r*X<sub>n</sub><sup>2</sup>  
+X<sub>n+1</sub>=-r*(x-1/2)<sup>2</sup>+r1/4  
 
-GEOMETRISCHE ERKLÄRUNG
