@@ -22,9 +22,8 @@ X<sub>n+m</sub>=k*X<sub>n+m-1</sub>
 =>  
 X<sub>n</sub>=k<sup>n</sup>*X<sub>1</sub>  
 
+Aufgrund von limitierten Ressourcen in ein Habitat wird bei steigender Anzahl der Population der Kamp um Ressourcen erschwert, weil eine limitierte Anzahl auf Ressourcen auf eine größere Population aufgeteilt werden muss. Das hat zur Folge, dass ab einer gewissen Populationsgröße nicht genügen Ressourcen für Alle da sind und die Sterberate sich erhöht. Deswegen wird es ein Limit der Größe der Population in einem Habitat geben, die maximale Anzahl einer Spezies in einem Habitat *X<sub>max</sub>*. Der Anteil der Population zur maximalen Population *x<sub>n</sub>* ist damit Aussagekräftiger, wie sich eine Population entwickelt.  
 
-Aufgrund von limitierten Ressourcen in Habitaten gibt es eine maximale Anzahl einer Spezies in diesen Habitat *X<sub>max</sub>*.  
-Deswegen wird der Anteil der Population zur maximalen Population genommen.  
 x<sub>n</sub>=X<sub>n</sub>/X<sub>max</sub>  
 
 Aus dem selben Grund, warum es eine maximale Population geben muss, ist ein exponentielles Wachstum nicht möglich. Beim Ressourcenkampf hat die Größe der Population auf die Änderung diese Population, also ist die Änderungsrate *k* nicht konstant und Ändert sich abhängig von der Population. Diese Abhängigkeit zwischen der Änderungsrate und der Population wurde von Verhulst untersucht und er fand heraus, dass die Änderungsrate *k* proportional zum Anteil der Differenz der Maximalen Population und der aktuellen Population ist:  
@@ -44,11 +43,12 @@ k=r*(1-x<sub>n</sub>)
 
 X<sub>n+1</sub>=r*X<sub>n</sub>*(1-X<sub>n</sub>)  
 
-Weil die genaue Anzahl der Population nicht so relevant ist, wie der Anteil zu maximalen Population wird 
-Den Ausdruck jetzt in die Formel X<sub>n+1</sub>=k*X<sub>n</sub> eingesetzt:  
-X<sub>n+1</sub>=r*X<sub>n</sub>*(1-X<sub>n</sub>)  
+Weil die genaue Anzahl der Population nicht so relevant ist, wie der Anteil zur maximalen Population genommen:  
 
-Damit haben wir die logistische Gleichung
+x<sub>n+1</sub>=r*x<sub>n</sub>*(1-x<sub>n</sub>)  
+
+Dies ist die Logistische Gleichung, welche Verhulst verwendet hat um die Population einer Spezies zu modellieren. Mit jeder Iteration (ein Jahr) wird ändert sich die Größe der Population.  
+
 ## Aufbau
 
 Der Aufbau der logistischen Gleichung wird anhand des Populationswachstums erklärt.
