@@ -17,7 +17,7 @@ Würde diese Formel bei einem konstanten *k* fortgesetzt werden, ergibt sich ein
 X<sub>n+1</sub>=k*X<sub>n</sub>  
 X<sub>n+2</sub>=k*X<sub>n+1</sub>  
 X<sub>n+3</sub>=k*X<sub>n+2</sub>  
-...
+...  
 X<sub>n+m</sub>=k*X<sub>n+m-1</sub>  
 =>  
 X<sub>n</sub>=k<sup>n</sup>*X<sub>1</sub>  
