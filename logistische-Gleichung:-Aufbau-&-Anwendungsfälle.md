@@ -27,11 +27,9 @@ Aufgrund von limitierten Ressourcen in Habitaten gibt es eine maximale Anzahl ei
 Deswegen wird der Anteil der Population zur maximalen Population genommen.  
 x<sub>n</sub>=X<sub>n</sub>/X<sub>max</sub>  
 
-Problem mit einen exponentielles Wachstum:  
-Mit steigender Anzahl der Population wächst der Ressourcenkampf.  
-=> Je größer die Anzahl der Spezies, desto schwieriger ist es Ressourcen zu finden.  
-*k* ist nicht stabil, also der Wachstum einer Spezies ist aufgrund des Ressourcenkampfes nicht konstant.  
-=> *k* muss abhängig von x<sub>n</sub> sein  
+Aus dem selben Grund, warum es eine maximale Population geben muss, ist ein exponentielles Wachstum nicht möglich. Beim Ressourcenkampf hat die Größe der Population auf die Änderung diese Population, also ist die Änderungsrate *k* nicht konstant und Ändert sich abhängig von der Population. Diese Abhängigkeit zwischen der Änderungsrate und der Population wurde von Verhulst untersucht und er fand heraus, dass die Änderungsrate *k* proportional zum Anteil der Differenz der Maximalen Population und der aktuellen Population ist:  
+
+=> k~((X<sub>max</sub>-X<sub>n</sub>)/X<sub>max</sub>)  
 => k~(1-x<sub>n</sub>)  
 
 Die Proportionalität wird mit dem Faktor *r* beschrieben.  
