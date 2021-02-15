@@ -3,17 +3,25 @@ Die logistische Gleichung eignet sich zum Untersuchen der Eigenschaften von nich
 
 Dynamische Systeme sind zeitlich Abhängige Modelle eines Prozesses. Der Verlauf des Modelles ist abhängig von den Startbedingungen(-werte). 
 Mit den exakt selben Startwerten verhält sich ein solches Modell gleich, also aus den selben Input wird ist ein selber Output zu erwarten. 
-Dabei hat die Startzeit kein Einfluss auf den Verlauf des Systems. Bei der logistischen Gleichung handelt es sich eine zeitdiskretes System.  
-Der Zustand des Modells ändert sich nicht kontinuierlich, sondern pro Integration, Nichtlineare Systeme werden nicht immer durch eine Proportionalität erklärt, also die Ursache ist nicht immer Proportional zur Wirkung.  
+Dabei hat die Startzeit kein Einfluss auf den Verlauf des Systems. Bei der logistischen Gleichung handelt es sich eine zeitdiskretes System, das heißt, dass der Zustand des Modells sich nicht kontinuierlich ändert, sondern pro Integration.  
+Nichtlineare Systeme werden nicht immer durch eine Proportionalität erklärt, also die Ursache ist nicht immer Proportional zur Wirkung.  
 
 ## Herleitung
-Die logistische Gleichung wurde 1837 von Pierre Francis Verhulst eingeführt als Populationsmodell einer Spezies.  
-Er ist davon ausgegangen, dass es eine Population mit einer Anzahl *X<sub>n</sub>* gibt.  
-Die Population ändert sich im darauffolgenden Jahr um ein gewissen Faktor *k*.   
-Daraus folgt: X<sub>n+1</sub>=k*X<sub>n</sub>
+Die logistische Gleichung wurde 1837 von Pierre Francis Verhulst eingeführt, um die Population einer Spezies zu modellieren.  
+Er ist davon ausgegangen, dass es eine Population mit einer Anzahl *X<sub>n</sub>* an Lebewesen gibt. Diese Population ist nicht konstant, sondern ändert sich stetig. Diese Änderung ist von der Geburten- und Sterberate dieser Population abhängig. Diese Raten sind wiederum von verschiedensten biologischen Faktoren abhängig. Dieser Faktor *k*, beschreibt die Änderung der Population im darauffolgenden Jahr.  
 
-Aus dieser Formel würde ein exponentielles Wachstum folgen:  
-X<sub>n</sub>=k<sup>n</sup>*X<sub>1</sub>
+Daraus folgt, dass die Größe der Population im Folgejahr *X<sub>n+1</sub>* abhängig von der Änderungsrate und den aktuellen Populationstand ist: X<sub>n+1</sub>=k*X<sub>n</sub>  
+
+Würde diese Formel bei einem konstanten *k* fortgesetzt werden, ergibt sich ein exponentielles Wachstum der Population:  
+
+X<sub>n+1</sub>=k*X<sub>n</sub>  
+X<sub>n+2</sub>=k*X<sub>n+1</sub>  
+X<sub>n+3</sub>=k*X<sub>n+2</sub>  
+...
+X<sub>n+m</sub>=k*X<sub>n+m-1</sub>  
+=>  
+X<sub>n</sub>=k<sup>n</sup>*X<sub>1</sub>  
+
 
 Aufgrund von limitierten Ressourcen in Habitaten gibt es eine maximale Anzahl einer Spezies in diesen Habitat *X<sub>max</sub>*.  
 Deswegen wird der Anteil der Population zur maximalen Population genommen.  
