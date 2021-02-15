@@ -4,8 +4,7 @@ Die logistische Gleichung eignet sich zum Untersuchen der Eigenschaften von nich
 Dynamische Systeme sind zeitlich Abhängige Modelle eines Prozesses. Der Verlauf des Modelles ist abhängig von den Startbedingungen(-werte). 
 Mit den exakt selben Startwerten verhält sich ein solches Modell gleich, also aus den selben Input wird ist ein selber Output zu erwarten. 
 Dabei hat die Startzeit kein Einfluss auf den Verlauf des Systems. Bei der logistischen Gleichung handelt es sich eine zeitdiskretes System.  
-Der Zustand des Modells ändert sich nicht kontinuierlich, sondern pro Integration.  
-Nichtlineare Systeme werden nicht immer durch eine Proportionalität erklärt, also die Ursache ist nicht immer Proportional zur Wirkung.  
+Der Zustand des Modells ändert sich nicht kontinuierlich, sondern pro Integration, Nichtlineare Systeme werden nicht immer durch eine Proportionalität erklärt, also die Ursache ist nicht immer Proportional zur Wirkung.  
 
 ## Herleitung
 Die logistische Gleichung wurde 1837 von Pierre Francis Verhulst eingeführt als Populationsmodell einer Spezies.  
