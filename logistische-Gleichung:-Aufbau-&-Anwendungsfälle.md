@@ -29,14 +29,22 @@ x<sub>n</sub>=X<sub>n</sub>/X<sub>max</sub>
 
 Aus dem selben Grund, warum es eine maximale Population geben muss, ist ein exponentielles Wachstum nicht möglich. Beim Ressourcenkampf hat die Größe der Population auf die Änderung diese Population, also ist die Änderungsrate *k* nicht konstant und Ändert sich abhängig von der Population. Diese Abhängigkeit zwischen der Änderungsrate und der Population wurde von Verhulst untersucht und er fand heraus, dass die Änderungsrate *k* proportional zum Anteil der Differenz der Maximalen Population und der aktuellen Population ist:  
 
-=> k~((X<sub>max</sub>-X<sub>n</sub>)/X<sub>max</sub>)  
-=> k~(1-x<sub>n</sub>)  
+k~((X<sub>max</sub>-X<sub>n</sub>)/X<sub>max</sub>)  
+=>  
+k~(1-x<sub>n</sub>)  
 
 Die Proportionalität wird mit dem Faktor *r* beschrieben.  
 k=r*(1-x<sub>n</sub>)  
 
-Dabei ist *r* abhängig von der Sterbe-/Fortpflanzungsrate.  
+Dabei ist *r* abhängig von der Geburten- und Sterberate.  
 
+Diese Rückkopplung der aktuellen Population auf die folgende Population wird in die Formel für die Änderung der Population eingesetzt.  
+X<sub>n+1</sub>=k*X<sub>n</sub>  
+k=r*(1-x<sub>n</sub>) 
+
+X<sub>n+1</sub>=r*X<sub>n</sub>*(1-X<sub>n</sub>)  
+
+Weil die genaue Anzahl der Population nicht so relevant ist, wie der Anteil zu maximalen Population wird 
 Den Ausdruck jetzt in die Formel X<sub>n+1</sub>=k*X<sub>n</sub> eingesetzt:  
 X<sub>n+1</sub>=r*X<sub>n</sub>*(1-X<sub>n</sub>)  
 
