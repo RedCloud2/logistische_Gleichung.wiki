@@ -72,7 +72,7 @@ x<sub>n+1</sub>=r\*1\*(1-1)
 x<sub>n+1</sub>=r\*0  
 x<sub>n+1</sub>=0 
 
-![Github](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_abhaenigkeit_von_x0.png "Abhängigkeit von x0")  
+![Github](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_abhaenigkeit_von_x0_ausnahme.png "Abhängigkeit von x0")  
 
 *r* entscheidet über den langwierigen Populationsverlauf:  
 1. r<1: Das System läuft gegen null. Die Population wird aussterben.
