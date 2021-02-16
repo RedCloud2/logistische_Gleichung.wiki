@@ -64,7 +64,7 @@ Wenn wir diese x<sub>n</sub>-Werte in die logistischen Gleichung einsetzen würd
 x<sub>n+1</sub>=r*x<sub>n</sub>*(1-x<sub>n</sub>)  
 
 x<sub>n</sub>=0  
-x<sub>n+1</sub>=r\prod0\prod(1-0)  
+x<sub>n+1</sub>=r$\prod$0$\prod$(1-0)  
 
 *r* entscheidet über den langwierigen Populationsverlauf:  
 1. r<1: Das System läuft gegen null. Die Population wird aussterben.
