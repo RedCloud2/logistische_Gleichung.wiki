@@ -87,7 +87,10 @@ Somit ist r auf das Intervall [0;4] begrenzt.
 
 Jetzt ist es interessant, wie sich Folge der logistische Gleichung bei den verschiedenen r-Werte in diesem Intervall verhält. Für r=0 wird x<sub>n+1</sub>=0 und damit bleibt die Folge auf x<sub>n</sub>=0 konstant. Wenn die Eingabe einer Integration gleich der Ausgabe dieser Iteration ist, spricht man von einen Fixpunkt. Sobald ein Fixpunkt erreicht wird, bleibt die Folge konstant. Für r=0 ist also x<sub>n</sub>=1 der Fixpunkt der Folge.  
 
-Es gibt zwei Arten von Fixpunkte: stabile und unstabile. Bei stabilen Fixpunkte konvergiert die Folge zu diesen Fixpunkt, solange |f<sup>1</sup>(x)|<1 gilt.
+Es gibt zwei Arten von Fixpunkte: stabile und unstabile. Bei stabilen Fixpunkte konvergiert die Folge zu diesen Fixpunkt, solange |f<sup>1</sup>(x)|<1 gilt. Der Fixpunkt x<sub>n</sub>=0 gilt für jeden Wert von *r*, weil der Wert in der Folgeiteration immer null beträgt. Bilden wird die Ableitung der logistischen Funktion erhalten wir:  
+
+x<sub>n+1</sub>(x<sub>n</sub>)=r\*x<sub>n</sub>\*(1-x<sub>n</sub>)  
+x<sup>1<sup><sub>n+1</sub>(x<sub>n</sub>)=r\*(1-x<sub>n</sub>)-r\*x<sub>n</sub>  
 
 *r* entscheidet über den langwierigen Populationsverlauf:  
 1. r<1: Das System läuft gegen null. Die Population wird aussterben.
