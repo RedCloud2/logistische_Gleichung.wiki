@@ -53,8 +53,11 @@ Der Aufbau der logistischen Gleichung wird anhand des Populationswachstums erkl�
 
 Der Populationsbestand wird anteilig von der maximalen Population angegeben. Somit liegt x<sub>n</sub> im Intervall [0;1], wobei "1" angibt, dass die maximale Population erreicht ist und bei "0" wäre die Population ausgestorben. Der Populationswert zum Zeitpunkt t=0 beschreibt die Größe der Population zum Beginn der Aufzeichnung.  
 
+Wie in der Folgenden Abbildung zu erkennen hat der Startwert keine langfristige Auswirkung auf die Folge. Bei dieser Folge beträgt der r-Wert 2 und es ist zu erkennen, dass bei unterschiedlichen Startpopulationswert x<sub>n</sub> die Folge auf den Wert 0.5 läuft. Auf das Wachstum der Population übertragen, sagt es aus, dass die Population bei 50% der maximalen Population stagniert, also die Anzahl der Lebewesen, welche sterben ist gleich der Anzahl neu geborener Lebewesen dieser Spezies.  
 
 ![Github](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_abhaenigkeit_von_x0.png "Abhängigkeit von x0")  
+
+Zur dieser Aussage gibt es zwei Ausnahmen, wenn die Startpopulation gleich der maximal möglichen Population ist, also x<sub>n</sub>=1, 
 
 *r* entscheidet über den langwierigen Populationsverlauf:  
 1. r<1: Das System läuft gegen null. Die Population wird aussterben.
