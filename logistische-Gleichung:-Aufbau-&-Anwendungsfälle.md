@@ -85,7 +85,9 @@ Somit ist r auf das Intervall [0;4] begrenzt.
 
 ![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_erklaerung_r.png "Erklärung r")  
 
+Jetzt ist es interessant, wie sich Folge der logistische Gleichung bei den verschiedenen r-Werte in diesem Intervall verhält. Für r=0 wird x<sub>n+1</sub>=0 und damit bleibt die Folge auf x<sub>n</sub>=0 konstant. Wenn die Eingabe einer Integration gleich der Ausgabe dieser Iteration ist, spricht man von einen Fixpunkt. Sobald ein Fixpunkt erreicht wird, bleibt die Folge konstant. Für r=0 ist also x<sub>n</sub>=1 der Fixpunkt der Folge.  
 
+Es gibt zwei Arten von Fixpunkte: stabile und unstabile. Bei stabilen Fixpunkte konvergiert die Folge zu diesen Fixpunkt, solange |f<sup>1</sup>(x)|<1 gilt.
 
 *r* entscheidet über den langwierigen Populationsverlauf:  
 1. r<1: Das System läuft gegen null. Die Population wird aussterben.
