@@ -80,7 +80,7 @@ Wenn x<sub>n</sub> kein langfristige Auswirkung auf den Verlauf der logistischen
 
 Mit einer Änderung von *r* wird also der Verlauf der logistischen Gleichung verändert. Um herauszufinden wie *r* auf den Verlauf sich auswirkt, wird sich die logistische Gleichung grafisch angeschaut.  
 
-![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_abhaenigkeit_von_x0_ausnahme.png "Abhängigkeit von x0")  
+![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_erklaerung_r.png "Erklärung r")  
 
 *r* entscheidet über den langwierigen Populationsverlauf:  
 1. r<1: Das System läuft gegen null. Die Population wird aussterben.
