@@ -53,6 +53,9 @@ Der Aufbau der logistischen Gleichung wird anhand des Populationswachstums erkl�
 
 Der Populationsbestand wird anteilig von der maximalen Population angegeben. Somit liegt x<sub>n</sub> im Intervall [0;1], wobei "1" angibt, dass die maximale Population erreicht ist und bei "0" wäre die Population ausgestorben. Der Populationswert zum Zeitpunkt t=0 beschreibt die Größe der Population zum Beginn der Aufzeichnung.  
 
+
+![Abhängigkeit von x0](images/theorie/logistische_gleichung_abhaenigkeit_von_x0.png "Abhängigkeit von x0")  
+
 *r* entscheidet über den langwierigen Populationsverlauf:  
 1. r<1: Das System läuft gegen null. Die Population wird aussterben.
 2. 1<r<3: Das System stabilisiert sich auf einen Fixpunkt. Ab einen gewissen Zeitpunkt ist das System konstant. Es Sterben so viele, wie neu geboren werden.  
