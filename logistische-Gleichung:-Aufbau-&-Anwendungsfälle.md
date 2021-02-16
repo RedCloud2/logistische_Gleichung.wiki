@@ -32,10 +32,8 @@ k~((X<sub>max</sub>-X<sub>n</sub>)/X<sub>max</sub>)
 =>  
 k~(1-x<sub>n</sub>)  
 
-Die Proportionalität wird mit dem Faktor *r* beschrieben.  
+Die Proportionalität wird mit dem Faktor *r* beschrieben, ist diese Proportionalität abhängig von der Geburten- und Serberate, sowie alle Faktoren, die diese beeinflussen. 
 k=r*(1-x<sub>n</sub>)  
-
-Dabei ist *r* abhängig von der Geburten- und Sterberate.  
 
 Diese Rückkopplung der aktuellen Population auf die folgende Population wird in die Formel für die Änderung der Population eingesetzt.  
 X<sub>n+1</sub>=k*X<sub>n</sub>  
@@ -51,10 +49,9 @@ Dies ist die Logistische Gleichung, welche Verhulst verwendet hat um die Populat
 
 ## Aufbau
 
-Der Aufbau der logistischen Gleichung wird anhand des Populationswachstums erklärt.
+Der Aufbau der logistischen Gleichung wird anhand des Populationswachstums erklärt. Wichtig hierbei ist der Verlauf der Funktion nach mehreren Iterationen und die Auswirkung der Startparameter auf diesen Verlauf.  
 
-x<sub>n</sub> beschreibt den Anteil der Population von der Maximalen und liegt dadurch im Intervall [0;1].  
-Der Populationswert zum Zeitpunkt t=0 beschreibt den Anfangswert der Populations (zum Zeitpunkt der Messung).  
+Der Populationsbestand wird anteilig von der maximalen Population angegeben. Somit liegt x<sub>n</sub> im Intervall [0;1], wobei "1" angibt, dass die maximale Population erreicht ist und bei "0" wäre die Population ausgestorben. Der Populationswert zum Zeitpunkt t=0 beschreibt die Größe der Population zum Beginn der Aufzeichnung.  
 
 *r* entscheidet über den langwierigen Populationsverlauf:  
 1. r<1: Das System läuft gegen null. Die Population wird aussterben.
