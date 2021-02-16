@@ -85,14 +85,13 @@ Somit ist r auf das Intervall [0;4] begrenzt.
 
 ![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_erklaerung_r.png "Erklärung r")  
 
+
+
 *r* entscheidet über den langwierigen Populationsverlauf:  
 1. r<1: Das System läuft gegen null. Die Population wird aussterben.
 2. 1<r<3: Das System stabilisiert sich auf einen Fixpunkt. Ab einen gewissen Zeitpunkt ist das System konstant. Es Sterben so viele, wie neu geboren werden.  
 3. 3<r<3.57: Das System wiederholt sich Periodisch.
-4. 3.57<r<4: Im System bricht Chaos aus und das System verfolgt keine erkennbare Periode mehr. Kleinste Änderungen am System (von r) haben große Auswirkung auf das Ergebnis
-5. r>4: Das System verlässt den Intervall [0;1] => nicht relevant (würde in der realen Welt nicht vorkommen)
-
-=> r liegt im Intervall [0;4]
+4. 3.57<r<4: Im System bricht Chaos aus und das System verfolgt keine erkennbare Periode mehr. Kleinste Änderungen am System (von r) haben große Auswirkung auf das Ergebnis  
 
 ## Feigenbaum-Diagramm
 
