@@ -74,7 +74,7 @@ x<sub>n+1</sub>=0
 
 ![Github](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_abhaenigkeit_von_x0_ausnahme.png "Abhängigkeit von x0")  
 
-![geoffboeing geoffboeing.com/2015/03/chaos-theory-logistic-map/](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_abhaenigkeit_von_r.png "Abhängigkeit von r")
+![geoffboeing geoffboeing.com/2015/03/chaos-theory-logistic-map/](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_abhaenigkeit_von_r_new.png "Abhängigkeit von r")
 
 *r* entscheidet über den langwierigen Populationsverlauf:  
 1. r<1: Das System läuft gegen null. Die Population wird aussterben.
