@@ -57,7 +57,14 @@ Wie in der Folgenden Abbildung zu erkennen hat der Startwert keine langfristige 
 
 ![Github](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_abhaenigkeit_von_x0.png "Abhängigkeit von x0")  
 
-Zur dieser Aussage gibt es zwei Ausnahmen, wenn die Startpopulation gleich der maximal möglichen Population ist, also x<sub>n</sub>=1, 
+Zur dieser Aussage gibt es zwei Ausnahmen, wenn die Startpopulation gleich der maximal möglichen Population ist, also x<sub>n</sub>=1, und wenn es keine Startpopulation gibt (x<sub>n</sub>=0).  
+
+Wenn wir diese x<sub>n</sub>-Werte in die logistischen Gleichung einsetzen würden, wird es ab der ersten Iteration keine Population mehr geben.  
+
+x<sub>n+1</sub>=r*x<sub>n</sub>*(1-x<sub>n</sub>)  
+
+x<sub>n</sub>=0  
+x<sub>n+1</sub>=r\prod0\prod(1-0)  
 
 *r* entscheidet über den langwierigen Populationsverlauf:  
 1. r<1: Das System läuft gegen null. Die Population wird aussterben.
