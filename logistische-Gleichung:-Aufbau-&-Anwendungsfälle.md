@@ -59,7 +59,7 @@ Wie in der Folgenden Abbildung zu erkennen hat der Startwert keine langfristige 
 
 Zur dieser Aussage gibt es zwei Ausnahmen, wenn die Startpopulation gleich der maximal möglichen Population ist, also x<sub>n</sub>=1, und wenn es keine Startpopulation gibt (x<sub>n</sub>=0).  
 
-Wenn wir diese x<sub>n</sub>-Werte in die logistischen Gleichung einsetzen würden, wird es ab der ersten Iteration keine Population mehr geben.  
+Wenn wir diese x<sub>n</sub>-Werte in die logistischen Gleichung einsetzen würden, wird es ab der nächsten Iteration keine Population mehr geben.  
 
 x<sub>n+1</sub>=r\*x<sub>n</sub>\*(1-x<sub>n</sub>)  
 
@@ -73,6 +73,8 @@ x<sub>n+1</sub>=r\*0
 x<sub>n+1</sub>=0 
 
 ![Github](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_abhaenigkeit_von_x0_ausnahme.png "Abhängigkeit von x0")  
+
+Wenn x<sub>n</sub> kein langfristige Auswirkung auf den Verlauf der logistischen Gleichung hat, wird *r* den Verlauf der logistischen Gleichung bestimmen. In der folgenden Abbildung wird der Verlauf der logistischen Gleichung bei einen Konstanten Startwert von x<sub>0</sub>=0.5 dargestellt. Es ist zu erkennen, dass sich beim unterschiedlichen Werten von *r* die Funktion anders verläuft.  
 
 ![geoffboeing geoffboeing.com/2015/03/chaos-theory-logistic-map/](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_abhaenigkeit_von_r_new.png "Abhängigkeit von r")
 
