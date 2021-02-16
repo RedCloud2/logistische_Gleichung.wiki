@@ -74,6 +74,8 @@ x<sub>n+1</sub>=0
 
 ![Github](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_abhaenigkeit_von_x0_ausnahme.png "Abhängigkeit von x0")  
 
+![geoffboeing](https://i2.wp.com/geoffboeing.com/wp-content/uploads/2015/03/logistic-model-line.png?ssl=1 "Abhängigkeit von r")
+
 *r* entscheidet über den langwierigen Populationsverlauf:  
 1. r<1: Das System läuft gegen null. Die Population wird aussterben.
 2. 1<r<3: Das System stabilisiert sich auf einen Fixpunkt. Ab einen gewissen Zeitpunkt ist das System konstant. Es Sterben so viele, wie neu geboren werden.  
