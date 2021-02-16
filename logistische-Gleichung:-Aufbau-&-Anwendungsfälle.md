@@ -74,7 +74,7 @@ x<sub>n+1</sub>=0
 
 ![Github](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_abhaenigkeit_von_x0_ausnahme.png "Abhängigkeit von x0")  
 
-Wenn x<sub>n</sub> kein langfristige Auswirkung auf den Verlauf der logistischen Gleichung hat, wird *r* den Verlauf der logistischen Gleichung bestimmen. In der folgenden Abbildung wird der Verlauf der logistischen Gleichung bei einen Konstanten Startwert von x<sub>0</sub>=0.5 dargestellt. Es ist zu erkennen, dass sich beim unterschiedlichen Werten von *r* die Funktion anders verläuft.  
+Wenn x<sub>n</sub> kein langfristige Auswirkung auf den Verlauf der logistischen Gleichung hat, wird *r* den Verlauf der logistischen Gleichung bestimmen. In der folgenden Abbildung wird der Verlauf der logistischen Gleichung bei einen Konstanten Startwert von x<sub>0</sub>=0.5 dargestellt. Es ist zu erkennen, dass sich beim unterschiedlichen Werten von *r* die Funktion anders verläuft. Für die Werte r=0.5 und r=1 läuft der Graph gegen Null. Bei Werten von r=2 und 2.5 auf   
 
 ![geoffboeing geoffboeing.com/2015/03/chaos-theory-logistic-map/](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_abhaenigkeit_von_r_new.png "Abhängigkeit von r")
 
