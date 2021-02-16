@@ -78,7 +78,10 @@ Wenn x<sub>n</sub> kein langfristige Auswirkung auf den Verlauf der logistischen
 
 ![geoffboeing geoffboeing.com/2015/03/chaos-theory-logistic-map/](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_abhaenigkeit_von_r_new.png "Abhängigkeit von r")
 
-Mit einer Änderung von *r* wird also der Verlauf der logistischen Gleichung verändert. Um herauszufinden wie *r* auf den Verlauf sich auswirkt, wird sich die logistische Gleichung grafisch angeschaut.  
+Mit einer Änderung von *r* wird also der Verlauf der logistischen Gleichung verändert. Um herauszufinden wie *r* auf den Verlauf sich auswirkt, wird sich die logistische Gleichung grafisch angeschaut. In der Abbildung wird sich das Ergebnis einer Iteration der logistischen Gleichung untersucht. Auf der horizontalen Achse wird der Wert *x<sub>n</sub>* abgebildet, also der Anteil der aktuellen Population zur maximalen Population, deswegen ist nur der Intervall [0;1] von Relevanz. Die vertikale Achse bildet *x<sub>n+1</sub>* ab, auf den Anwendungsfall der Population bezogen, die Population des Folgejahres. In diesen Fall wird auch nur der Intervall [0;1] betrachtet.  
+
+Für den Wert r=0 wird *x<sub>n+1</sub>*=0, also die Population würde aussterben. Für Werte r<0 wird die Funktion im Intervall [0;1] negativ, damit würde *x<sub>n+1</sub>* außerhalb des Interpretationsbereich liegen und ist nicht weiter interessant. Bei dem Wert r=4 beträgt der maximale Wert der Funktion x<sub>n+1</sub>=1, damit wäre die maximale Population erreicht. Für alle Werte r>4 würde die Population die maximale Population überschreiten und ist somit nicht relevant. Das Maximum der Funktion wird bei x<sub>n</sub>=0.5 erreicht.  
+Somit ist r auf das Intervall [0;4] begrenzt.  
 
 ![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/logistische_gleichung_erklaerung_r.png "Erklärung r")  
 
