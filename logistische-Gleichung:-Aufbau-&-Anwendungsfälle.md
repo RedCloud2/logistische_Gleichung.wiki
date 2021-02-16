@@ -14,13 +14,13 @@ Daraus folgt, dass die Größe der Population im Folgejahr *X<sub>n+1</sub>* abh
 
 Würde diese Formel bei einem konstanten *k* fortgesetzt werden, ergibt sich ein exponentielles Wachstum der Population:  
 
-X<sub>n+1</sub>=k*X<sub>n</sub>  
-X<sub>n+2</sub>=k*X<sub>n+1</sub>  
-X<sub>n+3</sub>=k*X<sub>n+2</sub>  
+X<sub>n+1</sub>=k\*X<sub>n</sub>  
+X<sub>n+2</sub>=k\*X<sub>n+1</sub>  
+X<sub>n+3</sub>=k\*X<sub>n+2</sub>  
 ...  
-X<sub>n+m</sub>=k*X<sub>n+m-1</sub>  
+X<sub>n+m</sub>=k\*X<sub>n+m-1</sub>  
 =>  
-X<sub>n</sub>=k<sup>n</sup>*X<sub>1</sub>  
+X<sub>n</sub>=k<sup>n</sup>\*X<sub>1</sub>  
 
 Aufgrund von limitierten Ressourcen in ein Habitat wird bei steigender Anzahl der Population der Kamp um Ressourcen erschwert, weil eine limitierte Anzahl auf Ressourcen auf eine größere Population aufgeteilt werden muss. Das hat zur Folge, dass ab einer gewissen Populationsgröße nicht genügen Ressourcen für Alle da sind und die Sterberate sich erhöht. Deswegen wird es ein Limit der Größe der Population in einem Habitat geben, die maximale Anzahl einer Spezies in einem Habitat *X<sub>max</sub>*. Der Anteil der Population zur maximalen Population *x<sub>n</sub>* ist damit Aussagekräftiger, wie sich eine Population entwickelt.  
 
@@ -32,18 +32,18 @@ k~((X<sub>max</sub>-X<sub>n</sub>)/X<sub>max</sub>)
 =>  
 k~(1-x<sub>n</sub>)  
 
-Die Proportionalität wird mit dem Faktor *r* beschrieben, ist diese Proportionalität abhängig von der Geburten- und Serberate, sowie alle Faktoren, die diese beeinflussen. 
-k=r*(1-x<sub>n</sub>)  
+Die Proportionalität wird mit dem Faktor *r* beschrieben, ist diese Proportionalität abhängig von der Geburten- und Sterberate, sowie alle Faktoren, die diese beeinflussen. 
+k=r\*(1-x<sub>n</sub>)  
 
 Diese Rückkopplung der aktuellen Population auf die folgende Population wird in die Formel für die Änderung der Population eingesetzt.  
 X<sub>n+1</sub>=k*X<sub>n</sub>  
-k=r*(1-x<sub>n</sub>) 
+k=r\*(1-x<sub>n</sub>) 
 
-X<sub>n+1</sub>=r*X<sub>n</sub>*(1-X<sub>n</sub>)  
+X<sub>n+1</sub>=r\*X<sub>n</sub>\*(1-X<sub>n</sub>)  
 
 Weil die genaue Anzahl der Population nicht so relevant ist, wie der Anteil zur maximalen Population genommen:  
 
-x<sub>n+1</sub>=r*x<sub>n</sub>*(1-x<sub>n</sub>)  
+x<sub>n+1</sub>=r\*x<sub>n</sub>\*(1-x<sub>n</sub>)  
 
 Dies ist die Logistische Gleichung, welche Verhulst verwendet hat um die Population einer Spezies zu modellieren. Mit jeder Iteration (ein Jahr) wird ändert sich die Größe der Population.  
 
@@ -61,7 +61,7 @@ Zur dieser Aussage gibt es zwei Ausnahmen, wenn die Startpopulation gleich der m
 
 Wenn wir diese x<sub>n</sub>-Werte in die logistischen Gleichung einsetzen würden, wird es ab der ersten Iteration keine Population mehr geben.  
 
-x<sub>n+1</sub>=r*x<sub>n</sub>*(1-x<sub>n</sub>)  
+x<sub>n+1</sub>=r\*x<sub>n</sub>\*(1-x<sub>n</sub>)  
 
 x<sub>n</sub>=0  
 x<sub>n+1</sub>=r\*0\*(1-0)  
@@ -86,10 +86,10 @@ Im Intervall 1<r<3 läuft die Funktion gegen einen Grenzwert.
 Dadurch ergeben sich folgende Lösungen:  
 [1] x<sub>n</sub> = 0 
 [2] 
-x<sub>n+1</sub>=r*x<sub>n</sub>*(1-x<sub>n</sub>)  
-1=r*(1-x<sub>n</sub>)  
-1=r-r*x<sub>n</sub>  
-r*x<sub>n</sub>+1=r  
+x<sub>n+1</sub>=r\*x<sub>n</sub>\*(1-x<sub>n</sub>)  
+1=r\*(1-x<sub>n</sub>)  
+1=r-r\*x<sub>n</sub>  
+r\*x<sub>n</sub>+1=r  
 x<sub>n</sub>=(r-1)/r
 
 Für jeden Wert von r im Intervall [1;3] zeigt das Feigenbaum Diagramm den Grenzwert an.  
@@ -104,7 +104,7 @@ Die logistische Gleichung wird neben den Einsatz in der Biologie, für die Besch
 ++Geometrische Erklärung
 
 Durch das Unformen der logistischen Gleichung, ergibt eine nach unten geöffnete Parabel:  
-X<sub>n+1</sub>=r*X<sub>n</sub>*(1-X<sub>n</sub>)  
-X<sub>n+1</sub>=r*X<sub>n</sub>-r*X<sub>n</sub><sup>2</sup>  
-X<sub>n+1</sub>=-r*(x-1/2)<sup>2</sup>+r1/4  
+X<sub>n+1</sub>=r\*X<sub>n</sub>\*(1-X<sub>n</sub>)  
+X<sub>n+1</sub>=r\*X<sub>n</sub>-r\*X<sub>n</sub><sup>2</sup>  
+X<sub>n+1</sub>=-r\*(x-1/2)<sup>2</sup>+r1/4  
 
