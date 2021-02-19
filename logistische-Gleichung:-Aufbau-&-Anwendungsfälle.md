@@ -96,6 +96,15 @@ Für den Intervall ]0;1[ ist der Betrag der Steigung für r<=1 immer geringer al
 
 ![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/r_erkl%C3%A4rung_1.png "Erklärung r")  
 
+Der linke Teil der Abbildung zeigt den Verlauf der logistischen Gleichung bei einen Startwert von x<sub>0</sub>=0.2 und einen Wert von r=1.8. Es ist zuerkennen, dass die Folge einen Fixpunkt erreicht. Um herauszufinden, um welchen Wert es sich bei diesen Fixpunkt kann die logistische Gleichung verwendet werden. Ein Fixpunkt ist definiert, das der Input einer Funktion gleich dem Output ist, also für die logistische Gleichung bedeutet das: x<sub>n+1</sub>=x<sub>n</sub>. Eingesetzt in die Gleichung:  
+
+x<sub>n+1</sub>=x<sub>n</sub>  
+x<sub>n+1</sub>=r\*x<sub>n</sub>\*(1-x<sub>n</sub>)  
+x<sub>n</sub>=r\*x<sub>n</sub>\*(1-x<sub>n</sub>)  
+1=r\*(1-x<sub>n</sub>)  
+1=r-r\*x<sub>n</sub>  
+x<sub>n</sub>=(r-1)/r
+
 Die horizontale Achse gibt den Wert des Parameters *r* an und die vertikale Achse die Häufungspunkte. 
 Es wird für einen Startwert *x<sub>0</sub>* ein Wert *r* ausgewählt, unabhängig vom Startwert die Funktion nach mehreren Iterationen gleich verlaufen. 
 Wie oben beschrieben wird die Funktion für r<1 gegen *0* laufen. Deswegen zeigt das Feigenbaum-Diagramm nur den Verlauf im Intervall [1;4].  
