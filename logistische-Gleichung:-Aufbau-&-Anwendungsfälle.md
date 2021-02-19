@@ -149,7 +149,7 @@ Damit ist der Fixpunkt im Intervall [1;3] stabil, also die Folge wird auf den We
 
 ![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/r_erkl%C3%A4rung_4.png "Erklärung r")  
 
-Für Folgen mit r>3 gibt es keinen stabilen Fixpunkt, dadurch konvergieren solche Folgen nicht zu einen Fixpunkt. In der Abbildung sind zwei Folgen mit r=3.16 und r=3.5. Der obere Graph springt periodisch zwischen zwei Werten, wo hingegen der untere Graph zwischen viert Werte wechselt. 
+Für Folgen mit r>3 gibt es keinen stabilen Fixpunkt, dadurch konvergieren solche Folgen nicht zu einen Fixpunkt. In der Abbildung sind zwei Folgen mit r=3.16 und r=3.5. Der obere Graph springt periodisch zwischen zwei Werten, wo hingegen der untere Graph zwischen vier Werte wechselt. 
 
 ![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/r_erkl%C3%A4rung_5.png "Erklärung r")  
 
