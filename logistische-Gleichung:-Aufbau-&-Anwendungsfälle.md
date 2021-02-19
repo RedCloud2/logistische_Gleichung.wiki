@@ -92,12 +92,12 @@ Es gibt zwei Arten von Fixpunkte: stabile und unstabile. Bei stabilen Fixpunkte 
 x<sub>n+1</sub>(x<sub>n</sub>)=r\*x<sub>n</sub>\*(1-x<sub>n</sub>)  
 x<sup>1</sup><sub>n+1</sub>(x<sub>n</sub>)=r\*(1-x<sub>n</sub>)-r\*x<sub>n</sub>  
 
-Für den Intervall ]0;1[ ist der Betrag der Steigung für r<=1 immer geringer als eins, somit wird die Folge zu null konvergieren und x<sub>n</sub>=0 ist ein stabiler Fixpunkt für alle r<=1. Die Werte x<sub>n</sub>=0 und x<sub>n</sub>=1 müssen nicht betrachtet werden, weil die Funktion von diesen Werten immer auf null iteriert. Für r>1 ist x<sub>n</sub>=0 ein unstabiler Fixpunkt, also die Folge läuft nicht gegen diesen Fixpunkt, aber sollte dieser Fixpunkt erreicht werden, ist ab dieser Iteration die Folge kostant auf den Fixpunkt. 
+Für den Intervall ]0;1[ ist der Betrag der Steigung für r<=1 immer geringer als eins, somit wird die Folge zu null konvergieren und x<sub>n</sub>=0 ist ein stabiler Fixpunkt für alle r<=1. Die Werte x<sub>n</sub>=0 und x<sub>n</sub>=1 müssen nicht betrachtet werden, weil die Funktion von diesen Werten immer auf null iteriert. Für r>1 ist x<sub>n</sub>=0 ein unstabiler Fixpunkt, also die Folge läuft nicht gegen diesen Fixpunkt, aber sollte dieser Fixpunkt erreicht werden, ist ab dieser Iteration die Folge konstant auf den Fixpunkt. 
 
-*r* entscheidet über den langwierigen Populationsverlauf:  
-1. r<1: Das System läuft gegen null. Die Population wird aussterben.
-2. 1<r<3: Das System stabilisiert sich auf einen Fixpunkt. Ab einen gewissen Zeitpunkt ist das System konstant. Es Sterben so viele, wie neu geboren werden.  
-3. 3<r<3.57: Das System wiederholt sich Periodisch.
+Der Wert von *r* entscheidet über den Populationsverlauf, solange kein instabiler Fixpunkt erreicht wird, wie folgt:  
+Für r<=1 : Das System hat einen stabilen Fixpunkt bei null und das System wird diesen Fixpunkt erreichen.  
+Für 1<r<=3 Das System hat ein stabilen Fixpunkt bei (r-1)/r.  
+3. 3<r<~3.57: Das System wiederholt sich Periodisch.
 4. 3.57<r<4: Im System bricht Chaos aus und das System verfolgt keine erkennbare Periode mehr. Kleinste Änderungen am System (von r) haben große Auswirkung auf das Ergebnis  
 
 ## Feigenbaum-Diagramm
