@@ -94,15 +94,8 @@ x<sup>1</sup><sub>n+1</sub>(x<sub>n</sub>)=r\*(1-x<sub>n</sub>)-r\*x<sub>n</sub>
 
 Für den Intervall ]0;1[ ist der Betrag der Steigung für r<=1 immer geringer als eins, somit wird die Folge zu null konvergieren und x<sub>n</sub>=0 ist ein stabiler Fixpunkt für alle r<=1. Die Werte x<sub>n</sub>=0 und x<sub>n</sub>=1 müssen nicht betrachtet werden, weil die Funktion von diesen Werten immer auf null iteriert. Für r>1 ist x<sub>n</sub>=0 ein unstabiler Fixpunkt, also die Folge läuft nicht gegen diesen Fixpunkt, aber sollte dieser Fixpunkt erreicht werden, ist ab dieser Iteration die Folge konstant auf den Fixpunkt. 
 
-Der Wert von *r* entscheidet über den Populationsverlauf, solange kein instabiler Fixpunkt erreicht wird, wie folgt:  
-Für r<=1 : Das System hat einen stabilen Fixpunkt bei null und das System wird diesen Fixpunkt erreichen.  
-Für 1<r<=3 Das System hat ein stabilen Fixpunkt bei (r-1)/r.  
-Für 3<r<~3.57: Das System wiederholt sich Periodisch.  
-Für 3.57<r<4: Im System bricht Chaos aus und das System verfolgt keine erkennbare Periode mehr. Kleinste Änderungen am System (von r) haben große Auswirkung auf das Ergebnis  
+![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/r_erkl%C3%A4rung_1.png "Erklärung r")  
 
-## Feigenbaum-Diagramm
-
-Das Feigenbaum-Diagramm fasst die Beobachtungen für eine Folge *x<sub>n</sub>* zusammen.  
 Die horizontale Achse gibt den Wert des Parameters *r* an und die vertikale Achse die Häufungspunkte. 
 Es wird für einen Startwert *x<sub>0</sub>* ein Wert *r* ausgewählt, unabhängig vom Startwert die Funktion nach mehreren Iterationen gleich verlaufen. 
 Wie oben beschrieben wird die Funktion für r<1 gegen *0* laufen. Deswegen zeigt das Feigenbaum-Diagramm nur den Verlauf im Intervall [1;4].  
@@ -117,19 +110,24 @@ x<sub>n+1</sub>=r\*x<sub>n</sub>\*(1-x<sub>n</sub>)
 r\*x<sub>n</sub>+1=r  
 x<sub>n</sub>=(r-1)/r
 
-Für jeden Wert von r im Intervall [1;3] zeigt das Feigenbaum Diagramm den Grenzwert an.  
 
+
+Der Wert von *r* entscheidet über den Populationsverlauf, solange kein instabiler Fixpunkt erreicht wird, wie folgt:  
+Für r<=1 : Das System hat einen stabilen Fixpunkt bei null und das System wird diesen Fixpunkt erreichen.  
+Für 1<r<=3 Das System hat ein stabilen Fixpunkt bei (r-1)/r.  
+Für 3<r<~3.57: Das System wiederholt sich Periodisch.  
+Für 3.57<r<4: Im System bricht Chaos aus und das System verfolgt keine erkennbare Periode mehr. Kleinste Änderungen am System (von r) haben große Auswirkung auf das Ergebnis  
+
+## Feigenbaum-Diagramm
+
+Das Feigenbaum-Diagramm fasst die Beobachtungen für eine Folge *x<sub>n</sub>* zusammen. Es soll der Zusammenhang von dem Parameter *r* und den langfristigen Verlauf der logistischen Gleichung dargestellt werden. Auf der horizontalen Achse *r* eingetragen und auf der vertikalen Achse die Häufungspunkte der logistischen Gleichung. Die Häufungspunkte geben an, wie häufig ein Wert von der logistischen Gleichung erreicht wird, beim jeweiligen Wert von *r*.  
+Für Folgen, die auf einen Fixpunkt laufen, wird der Wert des Fixpunktes deutlich öfters erreicht, als andere Werte. Zum Beispiel werden die ersten 100 Iteration der logistischen Gleichung für den Wert r=0.8 betrachtet. Für die meisten Startwerte von *x<sub>0</sub>* wird die Folge nach spätestens 10 Iterationen auf null sein. Also an 90 der 100 Iteration befindet sich der Wert bei null, dadurch ist null der größte Häufungspunkt. Für periodische Folgen gilt das selbe, nur dass dort die einzelnen Punkte der Periode am häufigsten vorkommen.  
+Aus diesem Diagramm kann dann abgelesen werden, wie sich eine Folge entwickeln wird.  
+Für jeden Wert von r im Intervall [1;3] zeigt das Feigenbaum Diagramm den stabilen Fixpunkt der logistischen Gleichung an.  
 Die Werte, welche sich Periodisch wiederholen, sind aus dem Diagramm erkennbar, dabei ist aber die Reinfolge der Werte nicht erkennbar.
 
-Für r-Werte über 3.57 bricht das Chaos aus, ab diesen Zeitpunkt verändern kleinste Änderungen von r das System so stark, dass Rückschlüsse auf den r-Wert schwerfallen.  
+Für r-Werte über 3.57 bricht das Chaos aus, ab diesen Zeitpunkt verändern kleinste Änderungen von r das System so stark, dass Rückschlüsse auf den r-Wert schwerfallen. Es sind keine eindeutige Häufungspunkte zu erkennen, wodurch es schwer fällt aus einen Abbild eines Verlaufes auf die Ursprünglichen Parameter zu schließen.  
+
 ![Feigenbaum Diagram](https://upload.wikimedia.org/wikipedia/commons/7/7d/LogisticMap_BifurcationDiagram.png "Feigenbaum")
 
 Die logistische Gleichung wird neben den Einsatz in der Biologie, für die Beschreibung von chaotischen Systemen genutzt.
-
-++Geometrische Erklärung
-
-Durch das Unformen der logistischen Gleichung, ergibt eine nach unten geöffnete Parabel:  
-X<sub>n+1</sub>=r\*X<sub>n</sub>\*(1-X<sub>n</sub>)  
-X<sub>n+1</sub>=r\*X<sub>n</sub>-r\*X<sub>n</sub><sup>2</sup>  
-X<sub>n+1</sub>=-r\*(x-1/2)<sup>2</sup>+r1/4  
-
