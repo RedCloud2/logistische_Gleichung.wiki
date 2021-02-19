@@ -140,9 +140,12 @@ x<sub>n</sub>=(r-1)/r
 
 |r-(r-1)-(r-1)|=1  
 
-|r-2\*(r-1)|=1  
+|2-3r|=1  
 
+Lösung 1: r=1  
+Lösung 2: r=3  
 
+Damit ist der Fixpunkt im Intervall [1;3] stabil, also die Folge wird auf den Wert (r-1)/r konvergieren, solange kein anderer Fixpunkt erreicht wird.  
 
 Der Wert von *r* entscheidet über den Populationsverlauf, solange kein instabiler Fixpunkt erreicht wird, wie folgt:  
 Für r<=1 : Das System hat einen stabilen Fixpunkt bei null und das System wird diesen Fixpunkt erreichen.  
