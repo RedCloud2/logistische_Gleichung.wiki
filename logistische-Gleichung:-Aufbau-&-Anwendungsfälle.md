@@ -120,6 +120,8 @@ Diese wurde fortgeführt und es ist zu erkenne, dass sich die Werte immer näher
 
 In dieser Abbildung wurden die logistische Funktion und f(x)=x dargestellt. Wenn an den Wert von x<sub>n+1</sub>(x<sub>n</sub>) eine Horizontale Gerade ziehen Würde (siehe Abbildung) ist der Schnittpunkt mit der Funktion f(x)=x an der Stelle des Wertes von x<sub>n+1</sub>(x<sub>n</sub>). Wird von diesen Schnittpunkt wieder zur logistischen Gleichung gegangen. Erreicht man den Wert von x<sub>n+2</sub>(x<sub>n+1</sub>). Diese Prozedur (siehe rechten Teil der Abbildung) kann solange vorgesetzt werden, bis der Fixpunkt erreicht wird.  
 
+Jetzt muss überprüft werden ob es sich bei den Fixpunkten f(x)=x um stabile Fixpunkte handelt, also ob die Folgen immer auf diesen Fixpunkt zu laufen. Dafür muss der Betrag der Steigung im Intervall [0;1] der logistischen Gleichung unter eins sein. Es wird das Intervall ]1;4] von *r* betrachtet, weil für den Bereich zwischen null uns eins, wurde der Wert null als stabiler Fixpunkt bestimmt.  
+
 
 
 Der Wert von *r* entscheidet über den Populationsverlauf, solange kein instabiler Fixpunkt erreicht wird, wie folgt:  
