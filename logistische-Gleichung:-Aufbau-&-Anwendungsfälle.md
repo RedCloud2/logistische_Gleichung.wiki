@@ -124,7 +124,7 @@ Jetzt muss überprüft werden ob es sich bei den Fixpunkten f(x)=x um stabile Fi
 
 Es liegt ein stabiler Fixpunkt vor, falls diese beiden Eigenschaften gelten:  
 
-x<sub>n+1<sub>(x<sub>n</sub>)=x<sub>n</sub> und |x<sup>1</sup><sub>n+1</sub>| < 1  
+x<sub>n+1</sub>(x<sub>n</sub>)=x<sub>n</sub> und |x<sup>1</sup><sub>n+1</sub>| < 1  
 
 Es können die Grenzen der stabilen Fixpunkte berechnet werden, in dem |x<sup>1</sup><sub>n+1<sub>| = 1 gelten muss.  
 
@@ -149,7 +149,11 @@ Damit ist der Fixpunkt im Intervall [1;3] stabil, also die Folge wird auf den We
 
 ![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/r_erkl%C3%A4rung_4.png "Erklärung r")  
 
-Für Folgen mit r>3 gibt es keinen stabilen Fixpunkt, dadurch konvergieren solche Folgen nicht zu einen Fixpunkt. In der Abbildung sind zwei Folgen mit r=3.16 und r=3.5. Der obere Graph springt periodisch zwischen zwei Werten, wo hingegen der untere Graph zwischen vier Werte wechselt. 
+Für Folgen mit r>3 gibt es keinen stabilen Fixpunkt, dadurch konvergieren solche Folgen nicht zu einen Fixpunkt. In der Abbildung sind zwei Folgen mit r=3.16 und r=3.5. Der obere Graph springt periodisch zwischen zwei Werten, wo hingegen der untere Graph zwischen vier Werte wechselt.  
+
+Die periodischen Werte sind Fixpunkte einer zweifach Iterierten Funktion f(f(x)), also im unseren Fall x<sub>n+1</sub>(x<sub>n+1</sub>(x<sub>n</sub>)):  
+
+x<sub>n+1</sub>(x<sub>n+1</sub>(x<sub>n</sub>))=r\*(r\*x\*(1-x))\*(1-r\*x\*(1-x))  
 
 ![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/r_erkl%C3%A4rung_5.png "Erklärung r")  
 
