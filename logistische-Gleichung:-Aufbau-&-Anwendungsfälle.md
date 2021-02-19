@@ -147,7 +147,13 @@ Lösung 2: r=3
 
 Damit ist der Fixpunkt im Intervall [1;3] stabil, also die Folge wird auf den Wert (r-1)/r konvergieren, solange kein anderer Fixpunkt erreicht wird.  
 
-In der Abbildung sind Folgen 
+![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/r_erkl%C3%A4rung_4.png "Erklärung r")  
+
+Für Folgen mit r>3 gibt es keinen stabilen Fixpunkt, dadurch konvergieren solche Folgen nicht zu einen Fixpunkt. In der Abbildung sind zwei Folgen mit r=3.16 und r=3.5. Der obere Graph springt periodisch zwischen zwei Werten, wo hingegen der untere Graph zwischen viert Werte wechselt. 
+
+![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/r_erkl%C3%A4rung_5.png "Erklärung r")  
+
+Ungefähr ab den Wert r>3.57 bricht Chaos aus und es gibt keine periodischen Welterfolge mehr.
 
 Der Wert von *r* entscheidet über den Populationsverlauf, solange kein instabiler Fixpunkt erreicht wird, wie folgt:  
 Für r<=1 : Das System hat einen stabilen Fixpunkt bei null und das System wird diesen Fixpunkt erreichen.  
