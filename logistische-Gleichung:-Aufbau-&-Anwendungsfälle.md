@@ -155,6 +155,8 @@ Die periodischen Werte sind Fixpunkte einer zweifach Iterierten Funktion f(f(x))
 
 x<sub>n+1</sub>(x<sub>n+1</sub>(x<sub>n</sub>))=r\*(r\*x\*(1-x))\*(1-r\*x\*(1-x))  
 
+Für r=3.16 erhalten wir 3 Fixpunkte. Einmal den instabilen Fixpunkt aus f(x), also (r-1)/r und zwei weitere Fixpunkte aus f(f(x)). Der Fixpunkt aus f(x) ist auch in f(f(x)) instabil und liegt ungefähr bei x<sub>n</sub>=0.68. Die anderen beiden Fixpunkte sind stabil bei 0.53 und 0.79. Die Folge springt zwischen diesen beiden Werten und es entsteht eine periodische Folge.  
+
 ![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/r_erkl%C3%A4rung_5.png "Erklärung r")  
 
 Ungefähr ab den Wert r>3.57 bricht Chaos aus und es gibt keine periodischen Welterfolge mehr.
