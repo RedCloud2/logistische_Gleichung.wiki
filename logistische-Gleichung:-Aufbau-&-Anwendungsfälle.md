@@ -124,7 +124,7 @@ Jetzt muss überprüft werden ob es sich bei den Fixpunkten f(x)=x um stabile Fi
 
 Es liegt ein stabiler Fixpunkt vor, falls diese beiden Eigenschaften gelten:  
 
-x<sub>n+1<sub>(x<sub>n<sub>)=x<sub>n<sub> und |x<sup>1</sup><sub>n+1<sub>| < 1  
+x<sub>n+1<sub>(x<sub>n</sub>)=x<sub>n</sub> und |x<sup>1</sup><sub>n+1</sub>| < 1  
 
 Es können die Grenzen der stabilen Fixpunkte berechnet werden, in dem |x<sup>1</sup><sub>n+1<sub>| = 1 gelten muss.  
 
@@ -146,6 +146,8 @@ Lösung 1: r=1
 Lösung 2: r=3  
 
 Damit ist der Fixpunkt im Intervall [1;3] stabil, also die Folge wird auf den Wert (r-1)/r konvergieren, solange kein anderer Fixpunkt erreicht wird.  
+
+In der Abbildung sind Folgen 
 
 Der Wert von *r* entscheidet über den Populationsverlauf, solange kein instabiler Fixpunkt erreicht wird, wie folgt:  
 Für r<=1 : Das System hat einen stabilen Fixpunkt bei null und das System wird diesen Fixpunkt erreichen.  
