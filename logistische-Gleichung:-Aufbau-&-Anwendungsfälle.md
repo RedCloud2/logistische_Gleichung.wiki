@@ -118,7 +118,9 @@ Diese wurde fortgeführt und es ist zu erkenne, dass sich die Werte immer näher
 
 ![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/r_erkl%C3%A4rung_3.png "Erklärung r")  
 
-In dieser Abbildung wurden die logistische Funktion und f(x)=x dargestellt.
+In dieser Abbildung wurden die logistische Funktion und f(x)=x dargestellt. Wenn an den Wert von x<sub>n+1</sub>(x<sub>n</sub>) eine Horizontale Gerade ziehen Würde (siehe Abbildung) ist der Schnittpunkt mit der Funktion f(x)=x an der Stelle des Wertes von x<sub>n+1</sub>(x<sub>n</sub>). Wird von diesen Schnittpunkt wieder zur logistischen Gleichung gegangen. Erreicht man den Wert von x<sub>n+2</sub>(x<sub>n+1</sub>). Diese Prozedur (siehe rechten Teil der Abbildung) kann solange vorgesetzt werden, bis der Fixpunkt erreicht wird.  
+
+
 
 Der Wert von *r* entscheidet über den Populationsverlauf, solange kein instabiler Fixpunkt erreicht wird, wie folgt:  
 Für r<=1 : Das System hat einen stabilen Fixpunkt bei null und das System wird diesen Fixpunkt erreichen.  
