@@ -105,21 +105,20 @@ x<sub>n</sub>=r\*x<sub>n</sub>\*(1-x<sub>n</sub>)
 1=r-r\*x<sub>n</sub>  
 x<sub>n</sub>=(r-1)/r
 
-Die horizontale Achse gibt den Wert des Parameters *r* an und die vertikale Achse die Häufungspunkte. 
-Es wird für einen Startwert *x<sub>0</sub>* ein Wert *r* ausgewählt, unabhängig vom Startwert die Funktion nach mehreren Iterationen gleich verlaufen. 
-Wie oben beschrieben wird die Funktion für r<1 gegen *0* laufen. Deswegen zeigt das Feigenbaum-Diagramm nur den Verlauf im Intervall [1;4].  
-Im Intervall 1<r<3 läuft die Funktion gegen einen Grenzwert.  
-=> x<sub>n+1</sub>=x<sub>n</sub>  
-Dadurch ergeben sich folgende Lösungen:  
-[1] x<sub>n</sub> = 0 
-[2] 
-x<sub>n+1</sub>=r\*x<sub>n</sub>\*(1-x<sub>n</sub>)  
-1=r\*(1-x<sub>n</sub>)  
-1=r-r\*x<sub>n</sub>  
-r\*x<sub>n</sub>+1=r  
-x<sub>n</sub>=(r-1)/r
+Ausrechnen des Fixpunkt für r=1.8:  
 
+x<sub>n</sub>=(1.8-1)/1.8  
+x<sub>n</sub>=0.444444...  
 
+Somit können die Fixpunkte der Folge ausgerechnet werden, jetzt muss herausgefunden werden, warum und wie diese Fixpunkte erreicht werden. Im rechten Teil der Abbildung ist der erste Wert *x<sub>1</sub>* markiert.  
+
+![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/r_erkl%C3%A4rung_2.png "Erklärung r")  
+
+Diese wurde fortgeführt und es ist zu erkenne, dass sich die Werte immer näher an 0.44444, bis schließlich der Fixpunkt erreicht ist. Fixpunkte treten auf, wenn x<sub>n+1</sub>=x<sub>n</sub> gilt. Eine Funktion, die diese Bedingung immer Erfüllt ist f(x)=x. Deswegen müssen sich alle mögichen Fixpunkte auf dieser Geraden befinden. 
+
+![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/r_erkl%C3%A4rung_3.png "Erklärung r")  
+
+In dieser Abbildung wurden die logistische Funktion und f(x)=x dargestellt.
 
 Der Wert von *r* entscheidet über den Populationsverlauf, solange kein instabiler Fixpunkt erreicht wird, wie folgt:  
 Für r<=1 : Das System hat einen stabilen Fixpunkt bei null und das System wird diesen Fixpunkt erreichen.  
