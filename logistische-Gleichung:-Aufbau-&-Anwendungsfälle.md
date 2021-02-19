@@ -126,7 +126,7 @@ Es liegt ein stabiler Fixpunkt vor, falls diese beiden Eigenschaften gelten:
 
 x<sub>n+1</sub>(x<sub>n</sub>)=x<sub>n</sub> und |x<sup>1</sup><sub>n+1</sub>| < 1  
 
-Es können die Grenzen der stabilen Fixpunkte berechnet werden, in dem |x<sup>1</sup><sub>n+1<sub>| = 1 gelten muss.  
+Es können die Grenzen der stabilen Fixpunkte berechnet werden, in dem |x<sup>1</sup><sub>n+1</sub>| = 1 gelten muss.  
 
 |x<sup>1</sup><sub>n+1</sub>| = 1  
 x<sub>n+1</sub>(x<sub>n</sub>)=x<sub>n</sub>  
