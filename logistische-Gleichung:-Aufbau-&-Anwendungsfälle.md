@@ -92,7 +92,7 @@ Es gibt zwei Arten von Fixpunkte: stabile und unstabile. Bei stabilen Fixpunkte 
 x<sub>n+1</sub>(x<sub>n</sub>)=r\*x<sub>n</sub>\*(1-x<sub>n</sub>)  
 x<sup>1</sup><sub>n+1</sub>(x<sub>n</sub>)=r\*(1-x<sub>n</sub>)-r\*x<sub>n</sub>  
 
-Für den Intervall ]0;1[ ist der Betrag der Steigung für r<=1 immer geringer als eins, somit wird die Folge zu null konvergieren und x<sub>n</sub>=0 ist ein stabiler Fixpunkt für alle r<=1. Die Werte x<sub>n</sub>=0 und x<sub>n</sub>=1 müssen nicht betrachtet werden, weil die Funktion von diesen Werten immer auf null iteriert. Für r>1 ist x<sub>n</sub>=0 ein unstabiler Fixpunkt, also die Folge läuft nicht gegen diesen Fixpunkt, aber sollte dieser Fixpunkt erreicht werden, ist ab dieser Iteration die Folge konstant auf den Fixpunkt. 
+Für den Intervall ]0;1[ ist der Betrag der Steigung and der Stelle x<sub>n</sub>=0 für r<=1 immer geringer als eins, somit wird die Folge zu null konvergieren und x<sub>n</sub>=0 ist ein stabiler Fixpunkt für alle r<=1. Die Werte x<sub>n</sub>=0 und x<sub>n</sub>=1 müssen nicht betrachtet werden, weil die Funktion von diesen Werten immer auf null iteriert. Für r>1 ist x<sub>n</sub>=0 ein unstabiler Fixpunkt, also die Folge läuft nicht gegen diesen Fixpunkt, aber sollte dieser Fixpunkt erreicht werden, ist ab dieser Iteration die Folge konstant auf den Fixpunkt. 
 
 ![Geogebra](https://github.com/RedCloud2/logistische_Gleichung/blob/main/images/theorie/r_erkl%C3%A4rung_1.png "Erklärung r")  
 
@@ -121,6 +121,26 @@ Diese wurde fortgeführt und es ist zu erkenne, dass sich die Werte immer näher
 In dieser Abbildung wurden die logistische Funktion und f(x)=x dargestellt. Wenn an den Wert von x<sub>n+1</sub>(x<sub>n</sub>) eine Horizontale Gerade ziehen Würde (siehe Abbildung) ist der Schnittpunkt mit der Funktion f(x)=x an der Stelle des Wertes von x<sub>n+1</sub>(x<sub>n</sub>). Wird von diesen Schnittpunkt wieder zur logistischen Gleichung gegangen. Erreicht man den Wert von x<sub>n+2</sub>(x<sub>n+1</sub>). Diese Prozedur (siehe rechten Teil der Abbildung) kann solange vorgesetzt werden, bis der Fixpunkt erreicht wird.  
 
 Jetzt muss überprüft werden ob es sich bei den Fixpunkten f(x)=x um stabile Fixpunkte handelt, also ob die Folgen immer auf diesen Fixpunkt zu laufen. Dafür muss der Betrag der Steigung im Intervall [0;1] der logistischen Gleichung unter eins sein. Es wird das Intervall ]1;4] von *r* betrachtet, weil für den Bereich zwischen null uns eins, wurde der Wert null als stabiler Fixpunkt bestimmt.  
+
+Es liegt ein stabiler Fixpunkt vor, falls diese beiden Eigenschaften gelten:  
+
+x<sub>n+1<sub>(x<sub>n<sub>)=x<sub>n<sub> und |x<sup>1</sup><sub>n+1<sub>| < 1  
+
+Es können die Grenzen der stabilen Fixpunkte berechnet werden, in dem |x<sup>1</sup><sub>n+1<sub>| = 1 gelten muss.  
+
+|x<sup>1</sup><sub>n+1<sub>| = 1  
+x<sub>n+1<sub>(x<sub>n<sub>)=x<sub>n<sub>  
+
+|x<sup>1</sup><sub>n+1</sub>(x<sub>n</sub>)|=|r\*(1-x<sub>n</sub>)-r\*x<sub>n</sub>|=1  
+x<sub>n</sub>=(r-1)/r  
+
+|r\*(1-x<sub>n</sub>)-r\*x<sub>n</sub>|=1  
+
+|r\*(1-(r-1)/r)-r\*(r-1)/r|=1  
+
+|r-(r-1)-(r-1)|=1  
+
+|r-2\*(r-1)|=1  
 
 
 
