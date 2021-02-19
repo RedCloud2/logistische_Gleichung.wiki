@@ -97,8 +97,8 @@ Für den Intervall ]0;1[ ist der Betrag der Steigung für r<=1 immer geringer al
 Der Wert von *r* entscheidet über den Populationsverlauf, solange kein instabiler Fixpunkt erreicht wird, wie folgt:  
 Für r<=1 : Das System hat einen stabilen Fixpunkt bei null und das System wird diesen Fixpunkt erreichen.  
 Für 1<r<=3 Das System hat ein stabilen Fixpunkt bei (r-1)/r.  
-3. 3<r<~3.57: Das System wiederholt sich Periodisch.
-4. 3.57<r<4: Im System bricht Chaos aus und das System verfolgt keine erkennbare Periode mehr. Kleinste Änderungen am System (von r) haben große Auswirkung auf das Ergebnis  
+Für 3<r<~3.57: Das System wiederholt sich Periodisch.  
+Für 3.57<r<4: Im System bricht Chaos aus und das System verfolgt keine erkennbare Periode mehr. Kleinste Änderungen am System (von r) haben große Auswirkung auf das Ergebnis  
 
 ## Feigenbaum-Diagramm
 
