@@ -1,10 +1,12 @@
-# Allgemeiner Rückblick auf die bisherigen wissenschaftlichen Arbeiten
+# Background und ähnliche Arbeiten
 Es gibt eine beträchtliche Menge an wissenschaftlichen Arbeiten über die Logistische Gleichung und ihre Anwendungsfälle. Sie verwenden unterschiedliche Programmierumgebungen wie Python, JavaScript und Matlab. Im Allgemeinen sind die im Internet veröffentlichten wissenschaftlichen Arbeiten über die logistische Gleichung eher statisch, d. h. die Artikel liegen in Form von Text und Graphen vor, ohne die weitere Möglichkeit, mit ihnen zu interagieren und zu prüfen, wie sich die Graphen beim Ändern ihrer Parameter verhalten könnten. Ein dynamischer Graph kann helfen, das Verhalten der logistischen Gleichung besser zu verstehen. In seiner Arbeit von 2015 versuchte Boeing, die logistische Gleichung am Beispiel der Wachstumsrate einer Bevölkerung zu erklären. Seine Arbeit begann mit einer einfachen Erklärung nichtlinearer dynamischer Systeme und fuhr fort, die logistische Karte und ihr Verhalten anhand statischer Graphen zu erläutern. Als nächstes erklärte er das Chaos der logistischen Gleichung mithilfe des Bifraktions-Diagramms. Die Arbeit untersuchte nicht das Verhalten der logistischen Gleichung anhand des Verhulst-Diagrams. Andreas Lindnar hat auf der Website Geogebra einen kleinen Artikel veröffentlicht, in dem er die logistische Karte nur mit Hilfe des Cobweb-Diagramms erklärt hat, weitere Beschreibungen wurden in seinem Artikel nicht vorgenommen.
-# angewandte Techniken
-## Python und Nootbooks
+# Analyse der Anforderungen
+## Technologieübersicht
+### Python und Nootbooks
 Für diese Arbeit wurde die Programmiersprache Python ausgesucht. Python unterstützt die Verwendung von Nootbooks-Dokumenten. Notebook-Dokumente (oder "Notebooks", alles Kleinbuchstaben) sind Dokumente, die sowohl Computercode (z.B. Python) als auch Rich-Text-Elemente (Absatz, Gleichungen, Abbildungen, Links, etc...) enthalten. Notebook-Dokumente sind sowohl von Menschen lesbare Dokumente, die die Beschreibung und die Ergebnisse (Abbildungen, Tabellen, etc..) enthalten, als auch ausführbare Dokumente, die zur Durchführung der Datenauswertung ausgeführt werden können. Das erstellte Nootbook-Dokumente kann durch einem Web-Browser gezeigt wird. Das erstellte Nootbook kann via Google-Colab bearbeitet wird. "Colab" , ist ein Produkt von Google Research.  Colab erlaubt es jedem, beliebigen Python-Code über den Browser zu schreiben und auszuführen, und eignet sich besonders gut für maschinelles Lernen, Datenanalyse und Bildung. Technisch gesehen ist Colab ein gehosteter Jupyter-Notebook-Dienst, für dessen Nutzung keine Einrichtung erforderlich ist und der gleichzeitig kostenlosen Zugang zu Rechenressourcen einschließlich Grafikprozessoren bietet. Neben der Vermeidung der Installation von Ressourcen auf einem lokalen Rechner kann Colab die gemeinsame Arbeit an einem Nootbook von verschiedenen Benutzern unterstützen.
-## Verwendete Programmierbibliotheken
-### **ipywidgets**
+
+### Verwendete Programmierbibliotheken
+#### **ipywidgets**
 Widgets ermöglichen es dem Benutzer, mit dem Notebook zu interagieren, die Ausgabe entsprechend der Auswahl des Widgets zu manipulieren und Ereignisse zu steuern. Es kann dazu verwendet werden, die Eingaben des Benutzers aufzuzeichnen und kann einfach in ein Jupyter-Notebook implementiert werden.
 ipywidget ist eine Open-Source-Python-Bibliothek, die dazu dient, verschiedene Arten von Widgets zu erzeugen und in ein Jupyter-Notebook zu implementieren. Sie ist einfach zu bedienen und bietet eine Vielzahl von interaktiven Widgets.Jupyter Nootbook unterstützt eine ziemlich breite Auswahl an Widgets, darunter die folgenden:
 * Numerisch
@@ -19,17 +21,17 @@ ipywidget ist eine Open-Source-Python-Bibliothek, die dazu dient, verschiedene A
 * Farbwähler
 * Controller (z. B. Spiel-Controller)
 * Layout
-### **matplotlib**
+#### **matplotlib**
 Matplotlib ist eine beliebte Python-Bibliothek, die zum Erstellen von Diagrammen verwendet wird. Matplotlib begann als Projekt in den frühen 2000er Jahren, unter anderem um mit Python die elektronischen Signale im Gehirn von Epilepsiepatienten zu visualisieren. Der Schöpfer von Matplotlib, John D. Hunter, war ein Neurobiologe. Er suchte nach einer Möglichkeit, die Plot-Funktionen von MATLAB mit Python zu replizieren. Matplotlib ist nützlich für die Erstellung statischer 2D-Diagramme, die Art von Diagrammen, die in wissenschaftlichen Publikationen und Präsentationen enthalten sind. Fast jeder Plot, der in Microsoft Excel erstellt wird, kann mit Matplotlib erstellt werden. Matplotlib kann auch verwendet werden, um 3D-Diagramme und Animationen zu erstellen.
-### **numpy**
+#### **numpy**
 NumPy ist eine Python-Bibliothek, die für die Arbeit mit Arrays verwendet wird. Sie hat auch Funktionen für die Arbeit im Bereich der linearen Algebra, Fourier-Transformation und Matrizen. NumPy wurde im Jahr 2005 von Travis Oliphant entwickelt. Es ist ein Open-Source-Projekt und Sie können es frei verwenden. NumPy steht für Numerical Python. In Python gibt es Listen, die den Zweck von Arrays erfüllen, aber sie sind langsam in der Verarbeitung.
 NumPy zielt darauf ab, ein Array-Objekt bereitzustellen, das bis zu 50-mal schneller ist als traditionelle Python-Listen. Das Array-Objekt in NumPy heißt ndarray, es bietet eine Menge unterstützender Funktionen, die das Arbeiten mit ndarray sehr einfach machen. Arrays werden sehr häufig in der Datenwissenschaft verwendet, wo Geschwindigkeit und Ressourcen sehr wichtig sind.
-## GitHub
+### GitHub
 GitHub ist eine Website und ein Cloud-basierter Dienst, der Entwicklern hilft, ihren Code zu speichern und zu verwalten sowie Änderungen an ihrem Code zu verfolgen und zu kontrollieren. Um genau zu verstehen, was GitHub ist, muss man zwei miteinander verbundene Prinzipien kennen:
-### Versionsverwaltung:
+#### Versionsverwaltung:
 Die Versionsverwaltung hilft Entwicklern, Änderungen am Code eines Softwareprojekts zu verfolgen und zu verwalten. Wenn ein Softwareprojekt wächst, wird die Versionsverwaltung unerlässlich.  Die Versionsverwaltung lässt Entwickler durch Verzweigen und Zusammenführen sicher arbeiten.
 Bei der Verzweigung dupliziert ein Entwickler einen Teil des Quellcodes (genannt Repository). Der Entwickler kann dann sicher Änderungen an diesem Teil des Codes vornehmen, ohne den Rest des Projekts zu beeinflussen. Wenn der Entwickler dann seinen Teil des Codes richtig zum Laufen gebracht hat, kann er diesen Code wieder in den Haupt-Quellcode einfügen, um ihn offiziell zu machen. Alle diese Änderungen werden dann verfolgt und können bei Bedarf rückgängig gemacht werden.
-### Git:
+#### Git:
 Git ist ein spezielles Open-Source-Versionskontrollsystem, das 2005 von Linus Torvalds entwickelt wurde. Genauer gesagt ist Git ein verteiltes Versionskontrollsystem, was bedeutet, dass die gesamte Codebasis und die Historie auf dem Computer eines jeden Entwicklers verfügbar ist, was ein einfaches Verzweigen und Zusammenführen zulässt.
 
 GitHub ist ein gewinnorientiertes Unternehmen, das einen Cloud-basierten Git-Repository-Hosting-Service anbietet. Im Wesentlichen macht es Einzelpersonen und Teams die Verwendung von Git für die Versionskontrolle und Zusammenarbeit sehr viel einfacher.
