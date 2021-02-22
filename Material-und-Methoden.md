@@ -47,3 +47,24 @@ Git ist ein spezielles Open-Source-Versionskontrollsystem, das 2005 von Linus To
 GitHub ist ein gewinnorientiertes Unternehmen, das einen Cloud-basierten Git-Repository-Hosting-Service anbietet. Im Wesentlichen macht es Einzelpersonen und Teams die Verwendung von Git für die Versionskontrolle und Zusammenarbeit sehr viel einfacher.
 Die Benutzeroberfläche von GitHub ist so benutzerfreundlich, dass selbst unerfahrene Programmierer die Vorteile von Git nutzen können. Ohne GitHub erfordert die Verwendung von Git in der Regel etwas mehr technisches Verständnis und den Umgang mit der Befehlszeile.
 GitHub ist jedoch so benutzerfreundlich, dass manche Leute GitHub sogar für die Verwaltung anderer Arten von Projekten verwenden - wie das Schreiben von Büchern. Außerdem kann sich jeder kostenlos anmelden und ein öffentliches Code-Repository hosten, was GitHub besonders bei Open-Source-Projekten beliebt macht. Als Unternehmen verdient GitHub sein Geld mit dem Verkauf von gehosteten privaten Code-Repositories sowie mit anderen geschäftsorientierten Plänen, die es Unternehmen erleichtern, Teammitglieder und Sicherheit zu verwalten. Wir bei Kinsta nutzen GitHub ausgiebig, um interne Projekte zu verwalten und zu entwickeln.
+
+## Funktionelle Anforderungen 
+* **FA 1**
+* **FA 2**
+* **FA 3**
+* **FA 4**
+* **FA 5**
+* **FA 6**
+* **FA 7**
+* **FA 8**
+## Nicht-Funktionelle Anforderungen
+* **NFA 1**
+* **NFA 2**
+* **NFA 3**
+* **NFA 4**
+* **NFA 5**
+* **NFA 6**
+* **NFA 7**
+* **NFA 8**
+
+# Realisierung
