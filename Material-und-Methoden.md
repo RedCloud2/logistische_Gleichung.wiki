@@ -49,22 +49,22 @@ Die Benutzeroberfläche von GitHub ist so benutzerfreundlich, dass selbst unerfa
 GitHub ist jedoch so benutzerfreundlich, dass manche Leute GitHub sogar für die Verwaltung anderer Arten von Projekten verwenden - wie das Schreiben von Büchern. Außerdem kann sich jeder kostenlos anmelden und ein öffentliches Code-Repository hosten, was GitHub besonders bei Open-Source-Projekten beliebt macht. Als Unternehmen verdient GitHub sein Geld mit dem Verkauf von gehosteten privaten Code-Repositories sowie mit anderen geschäftsorientierten Plänen, die es Unternehmen erleichtern, Teammitglieder und Sicherheit zu verwalten. Wir bei Kinsta nutzen GitHub ausgiebig, um interne Projekte zu verwalten und zu entwickeln.
 
 ## Funktionelle Anforderungen 
-* **FA 1**
-* **FA 2**
-* **FA 3**
-* **FA 4**
-* **FA 5**
-* **FA 6**
-* **FA 7**
-* **FA 8**
+* **FA 1** Das programmierte Nootbook muss die folgenden Diagramme darstellen können
+** Das logistische Gleichung in Abhängigkeit vom Startwert und dem Parameter r
+** Die Bifurkation der logistische Gleichung
+** Das Verhulst-Diagram
+** Das Lyapunov-Exponent für die logistische Gleichung
+* **FA 2** Das programmierte Nootbook muss die Fixpunkte bei jedem Wert für r und X0 anzeigen
+* **FA 3** Benutzer können mit den erwähnten aufbereiteten Diagrammen durch Schieberegler interagieren oder sie können den gewünschten Wert von X0 und r in einem Textfeld eingeben 
+* **FA 4** Die Benutzer können zwei Diagramme mit einem Kontrollkästchen miteinander vergleichen. 
+* **FA 5** Eine Animation für den kontinuierlichen Wechsel im Bifurkation und der logischen Gleichung muss verfügbar sein 
+* **FA 6** Das erstellte Nootbook muss in Github für Benutzer verfügbar sein
+
 ## Nicht-Funktionelle Anforderungen
-* **NFA 1**
-* **NFA 2**
-* **NFA 3**
-* **NFA 4**
-* **NFA 5**
-* **NFA 6**
-* **NFA 7**
-* **NFA 8**
+* **NFA 1** Schnelligkeit
+* **NFA 2** Benutzerfreundlichkeit
+* **NFA 3** Ansprechende Funktionalität: Die Gestaltung des User Interface ist dabei darauf ausgelegt,dass der Benutzer grundlegende Funktionen anhand der Gestaltung und Anordnung der Buttons und weiteren Bedienelementen nicht als Herausforderung findet
+* **NFA 4** Ausfallsicherheit/Verfügbarkeit: Das Nootbook ist immer verfügbar
+
 
 # Realisierung
