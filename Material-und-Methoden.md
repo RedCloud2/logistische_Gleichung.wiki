@@ -69,7 +69,8 @@ GitHub ist jedoch so benutzerfreundlich, dass manche Leute GitHub sogar für die
 
 # Realisierung
 ## Widget-Dikleration
-Das Nootbook verfügt über fünf Widgets (Zwei Schieberegler und zwei Textfelder und ein Kontrollkästchen). Mit den Schieberegler können die Benutzer die Werte von r und X0 wechseln. 
+Das Nootbook verfügt über fünf Widgets (Zwei Schieberegler und zwei Textfelder und ein Kontrollkästchen). Mit den Schiebereglern können die Benutzer die Werte von r und X0 wechseln. Der Schieberegler wird mit einem festgelegten, anfänglichen Wert angezeigt. Die untere und obere Grenze wird durch min und max festgelegt, und der Wert kann entsprechend dem Parameter step erhöht werden. Die Beschriftung des Schiebereglers wird durch den Parameter description definiert. Die Ausrichtung des Schiebereglers ist entweder "horizontal" (Voreinstellung) oder "vertikal". Das Parameter readout zeigt den aktuellen Wert des Schiebereglers daneben an. Das Parameter readout_format gibt die Formatfunktion an, die zur Darstellung des Schiebereglerwerts verwendet wird.
+
 `ipywidgets.widgets.FloatSlider(
     value=0.5,
     min=0,
@@ -77,9 +78,25 @@ Das Nootbook verfügt über fünf Widgets (Zwei Schieberegler und zwei Textfelde
     step=0.01,
     description='r',
     disabled=False,
-    continuous_update=False,
     orientation='horizontal',
     readout=True,
     readout_format='.2f',
-    layout=ipywidgets.Layout(width='auto', height='auto')
 )`
+
+man kann auch die werte von r und X0 mit einem Textbox eingeben. Das Textbox wird mit einem festgelegten, anfänglichen Wert angezeigt. Die untere und obere Grenze wird durch min und max festgelegt. Die Beschriftung des Schiebereglers wird durch den Parameter description definiert.
+`ipywidgets.widgets.BoundedFloatText(
+     value=0.5,
+    min=0.0,
+    max=4.0,
+    description='r:',
+)`
+
+das Kontrollkästchen is_saved dient dazu, den zuletzt gezeichneten Graphen beizubehalten, um ihn nach Änderung der Werte von r und X0 mit dem neuen Graphen zu vergleichen. 
+
+`is_saved_widget = ipywidgets.widgets.Checkbox(
+    value=False,
+    description='latzte Graph speichern?',
+    disabled=False
+    
+)`
+
