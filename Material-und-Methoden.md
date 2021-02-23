@@ -52,8 +52,36 @@ GitHub ist jedoch so benutzerfreundlich, dass manche Leute GitHub sogar für die
 ### For-Schleife 
 Die Python for-Schleife wird verwendet, um über eine Folge von Elementen zu iterieren. Sie wird mit dem reservierten Schlüsselwort (for) implementiert.
 Der for-Schleifencode wird für jedes Element der Sequenz ausgeführt. Das Verlassen der for-Schleife kann mit der break-Anweisung erfolgen und die continue-Anweisung wird dazu verwendet, die Ausführung des Codes in der for-Schleife für ein Element zu überspringen. 
-Die for-Schleife wird verwendet, um über Tupel, Liste, Menge oder String zu iterieren. Alle diese Objekte sind in Python eine Sequenz und verschachtelte for-Schleifen werden verwendet, um über eine Sequenz von Sequenzen zu iterieren. Oft wird mit 
+Die for-Schleife wird verwendet, um über Tupel, Liste, Menge oder String zu iterieren. Alle diese Objekte sind in Python eine Sequenz und verschachtelte for-Schleifen werden verwendet, um über eine Sequenz von Sequenzen zu iterieren. Oft werden die folgenden Funktionen mit der for-Schleife verwendet:
+* range(): Die Python-Funktion range() erzeugt eine Folge von Zahlen. Wir können diese mit der for-Schleife verwenden, um einen Codeblock eine bestimmte Anzahl von Malen auszuführen.
+*  reversed(): Die for-Schleife iteriert durch die Sequenzelemente in der Reihenfolge ihres Auftretens, aber um durch die Elemente in der Umkehrung zu iterieren, kann die Funktion reversed() dies realisieren.
 
+### Listen 
+Python List ist eine veränderbare Sequenz. Listen können erstellt werden, indem Elemente innerhalb einer eckigen Klammer platziert werden. Die Listenelemente werden dann mit einem Komma getrennt. Verschachtelte Listen können auf die gleiche Weise erstellt werden. Die Liste ist eine geordnete Sammlung. Sie behält also die Reihenfolge bei, in der die Elemente hinzugefügt werden. Der Zugriff auf die Elemente einer Liste erfolgt durch Indizierung. Sie unterstützt auch den negativen Index, um Elemente vom Ende zum Anfang zu verweisen. Listen unterstützen zwei Operatoren: + für die Verkettung und * für die Wiederholung der Elemente.  "in"-Operator wird verwendet, um zu prüfen, ob ein Element in der Liste vorhanden ist oder nicht. Wir können auch den "not in"-Operator mit einer Liste verwenden. Eine Liste wird zum Speichern homogener Elemente verwendet, wobei das Hinzufügen/Aktualisieren/Löschen von Elementen erforderlich ist. Oft werden die folgenden Funktionen mit den Listen verwendet:
+
+* append(object): Mit dieser Funktion wird ein Element an das Ende der Liste angehängt.
+* index(objekt, start, end): Diese Funktion gibt den ersten Index des Objekts in der Liste zurück. Wenn das Objekt nicht gefunden wird, dann wird ValueError ausgelöst. Start und Ende sind optionale Argumente, um den Index anzugeben, ab dem die Suche nach dem Objekt beginnen und enden soll.
+* count(Objekt): Diese Funktion gibt die Anzahl der Vorkommen des Objekts in der Liste zurück.
+* reverse(): Diese Funktion kehrt die Listenelemente um.
+* clear(): mit dieser Funktion werden alle Elemente aus der Liste entfernt.
+* copy(): Diese Funktion gibt eine oberflächliche Kopie der Liste zurück.
+* extend(iterable) Diese Funktion fügt alle Elemente aus der Iterable an das Ende der Liste an. Einige der bekannten Iterablen in Python sind Tupel, Liste und String.
+* insert(index, object) Diese Funktion fügt das Objekt unmittelbar vor dem angegebenen Index ein. Wenn der Indexwert größer als die Länge der Liste ist, wird das Objekt am Ende der Liste eingefügt. Ist der Indexwert negativ und nicht im Bereich, dann wird das Objekt am Anfang der Liste eingefügt.
+* pop(index): Diese Funktion entfernt das Element am angegebenen Index und gibt es zurück. Wenn der Index nicht angegeben wird, wird das letzte Element entfernt und zurückgegeben. Diese Funktion löst IndexError aus, wenn die Liste leer ist oder der Index außerhalb des Bereichs liegt.
+* remove(Objekt) Diese Funktion entfernt das erste Vorkommen des angegebenen Objekts aus der Liste. Wenn das Objekt nicht in der Liste gefunden wird, wird ValueError ausgelöst.
+
+### Lambdas
+Die Python-Lambda-Funktion oder anonyme Python-Funktion hat keinen Namen. Eine Lambda-Funktion kann ein oder mehrere Argumente haben, aber sie kann nur einen Ausdruck haben. Der Ausdruck wird ausgewertet und das Ergebnis wird von der Lambda-Funktion zurückgegeben. Lambda wird Für kleine Aufgaben mit wenig Komplexität oder Wenn die Funktion nur einen einzigen Ausdruck hat. Es ist nützlich, wenn ein Funktionsargument eine andere Funktion ist, wie z. B. die Funktionen map(), filter() und reduce().
+* map(): Die map()-Funktionin Python wird häufig verwendet, um eine Funktion oder Operation auf eine Sequenz von Daten anzuwenden. Die Methode gibt nach Anwendung einer bestimmten Funktion auf alle Elemente von iterable ein map-Objekt zurück.
+`map_object= map( method , iterable_object, ... )
+`
+Die Methode ist die Funktion, an die die map()-Methode die einzelnen Elemente aus dem iterierbaren Objekt übergeben soll,
+iterable_object ist der Datensatz, auf dem wir die Funktionsoperation durchführen wollen. Wir können mehrere Iterablen an die Methode map() übergeben, indem wir sie einfach mit Kommas(',') trennen. Die Funktion würde dann auf alle parallel angewendet werden,
+map_object ist das iterable Objekt, das von der Methode map() zurückgegeben wird, nachdem die Funktion auf alle Elemente der übergebenen Objekte angewandt wurde.
+
+* filter(): Die Funktion filter() nimmt eine Funktion und eine Iterable als Argument. Die Funktion wird auf jedes Element der Iterable angewendet. Wenn die Funktion True zurückgibt, wird das Element zur zurückgegebenen Iterable hinzugefügt.
+
+* reduce(): Die Funktion reduce() ist im Modul functools vorhanden. Diese Funktion nimmt eine Funktion und eine Reihenfolge als Argument an. Die Funktion sollte zwei Argumente akzeptieren. Die Elemente aus der Sequenz werden zusammen mit dem kumulierten Wert an die Funktion übergeben. Das Endergebnis ist ein einzelner Wert.
 
 
 
