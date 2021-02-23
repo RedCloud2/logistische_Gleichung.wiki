@@ -68,3 +68,18 @@ GitHub ist jedoch so benutzerfreundlich, dass manche Leute GitHub sogar für die
 
 
 # Realisierung
+## Widget-Dikleration
+Das Nootbook verfügt über fünf Widgets (Zwei Schieberegler und zwei Textfelder und ein Kontrollkästchen). Mit den Schieberegler können die Benutzer die Werte von r und X0 wechseln. 
+`ipywidgets.widgets.FloatSlider(
+    value=0.5,
+    min=0,
+    max=4.0,
+    step=0.01,
+    description='r',
+    disabled=False,
+    continuous_update=False,
+    orientation='horizontal',
+    readout=True,
+    readout_format='.2f',
+    layout=ipywidgets.Layout(width='auto', height='auto')
+)`
