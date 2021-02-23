@@ -48,6 +48,18 @@ GitHub ist ein gewinnorientiertes Unternehmen, das einen Cloud-basierten Git-Rep
 Die Benutzeroberfläche von GitHub ist so benutzerfreundlich, dass selbst unerfahrene Programmierer die Vorteile von Git nutzen können. Ohne GitHub erfordert die Verwendung von Git in der Regel etwas mehr technisches Verständnis und den Umgang mit der Befehlszeile.
 GitHub ist jedoch so benutzerfreundlich, dass manche Leute GitHub sogar für die Verwaltung anderer Arten von Projekten verwenden - wie das Schreiben von Büchern. Außerdem kann sich jeder kostenlos anmelden und ein öffentliches Code-Repository hosten, was GitHub besonders bei Open-Source-Projekten beliebt macht. Als Unternehmen verdient GitHub sein Geld mit dem Verkauf von gehosteten privaten Code-Repositories sowie mit anderen geschäftsorientierten Plänen, die es Unternehmen erleichtern, Teammitglieder und Sicherheit zu verwalten. Wir bei Kinsta nutzen GitHub ausgiebig, um interne Projekte zu verwalten und zu entwickeln.
 
+## Einführung in der Grundlagen der Programmierung
+### For-Schleife 
+Die Python for-Schleife wird verwendet, um über eine Folge von Elementen zu iterieren. Sie wird mit dem reservierten Schlüsselwort (for) implementiert.
+Der for-Schleifencode wird für jedes Element der Sequenz ausgeführt. Das Verlassen der for-Schleife kann mit der break-Anweisung erfolgen und die continue-Anweisung wird dazu verwendet, die Ausführung des Codes in der for-Schleife für ein Element zu überspringen. 
+Die for-Schleife wird verwendet, um über Tupel, Liste, Menge oder String zu iterieren. Alle diese Objekte sind in Python eine Sequenz und verschachtelte for-Schleifen werden verwendet, um über eine Sequenz von Sequenzen zu iterieren. Oft wird mit 
+
+
+
+
+
+
+
 ## Funktionelle Anforderungen 
 * **FA 1** Das programmierte Nootbook muss die folgenden Diagramme darstellen können
 ** Das logistische Gleichung in Abhängigkeit vom Startwert und dem Parameter r
