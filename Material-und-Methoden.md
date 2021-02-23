@@ -33,9 +33,42 @@ ipywidget ist eine Open-Source-Python-Bibliothek, die dazu dient, verschiedene A
 * Layout
 #### **matplotlib**
 Matplotlib ist eine beliebte Python-Bibliothek, die zum Erstellen von Diagrammen verwendet wird. Matplotlib begann als Projekt in den frühen 2000er Jahren, unter anderem um mit Python die elektronischen Signale im Gehirn von Epilepsiepatienten zu visualisieren. Der Schöpfer von Matplotlib, John D. Hunter, war ein Neurobiologe. Er suchte nach einer Möglichkeit, die Plot-Funktionen von MATLAB mit Python zu replizieren. Matplotlib ist nützlich für die Erstellung statischer 2D-Diagramme, die Art von Diagrammen, die in wissenschaftlichen Publikationen und Präsentationen enthalten sind. Fast jeder Plot, der in Microsoft Excel erstellt wird, kann mit Matplotlib erstellt werden. Matplotlib kann auch verwendet werden, um 3D-Diagramme und Animationen zu erstellen.
+
 #### **numpy**
-NumPy ist eine Python-Bibliothek, die für die Arbeit mit Arrays verwendet wird. Sie hat auch Funktionen für die Arbeit im Bereich der linearen Algebra, Fourier-Transformation und Matrizen. NumPy wurde im Jahr 2005 von Travis Oliphant entwickelt. Es ist ein Open-Source-Projekt und Sie können es frei verwenden. NumPy steht für Numerical Python. In Python gibt es Listen, die den Zweck von Arrays erfüllen, aber sie sind langsam in der Verarbeitung.
-NumPy zielt darauf ab, ein Array-Objekt bereitzustellen, das bis zu 50-mal schneller ist als traditionelle Python-Listen. Das Array-Objekt in NumPy heißt ndarray, es bietet eine Menge unterstützender Funktionen, die das Arbeiten mit ndarray sehr einfach machen. Arrays werden sehr häufig in der Datenwissenschaft verwendet, wo Geschwindigkeit und Ressourcen sehr wichtig sind.
+NumPy ist die am häufigsten verwendete Python-Bibliothek für wissenschaftliche Berechnungen. Sie bietet eine schnelle Python-Oberfläche, verwendet aber unter der Haube das viel schnellere C++ für die Berechnungen. Dies stellt sicher, dass die gute Lesbarkeit und die Python-Funktionen erhalten bleiben, während die eigentliche Berechnung viel schneller ist, als es reiner Python-Code könnte. Um ein Numpy-Array-Objekt zu deklarieren, muss zunächst die Numpy-Bibliothek importiert werden, anschließend ist ein Array mit der Bibliotheksfunktion np.array() zu instanziieren. 
+Jedes Array hat die folgenden Attribute :
+
+ndim (die Anzahl der Dimensionen)
+shape (die Größe der einzelnen Dimensionen)
+size (die Gesamtgröße des Arrays)
+dtype (der Datentyp des Arrays)
+
+NumPy stellt eine Methode reshape() zur Verfügung, mit der die Dimensionen des Numpy-Arrays geändert werden können und das ursprüngliche Array an dieser Stelle modifiziert wird. 
+
+Die NumPy-Funktion numpy.linspace() wird grundsätzlich dazu verwendet, eine lineare Sequenz aus dem angegebenen Zahlenbereich zu erzeugen.
+
+Normalerweise kann die Funktion numpy.arange() verwendet werden, um Sequenzen aus einem Bereich von Zahlen zu erzeugen. Das Problem mit der Funktion numpy.arange() ist, dass sie einen Präzisionsverlust im Ergebnis liefert, wenn ihr ein Argument vom Typ Fließkomma zur Verfügung gestellt wird.
+
+Daher kann die Funktion numpy.linspace() ihr vorgezogen werden.
+`numpy.linspace(start, stop, num = value, endpoint = True/False, retstep = False/True, dtype = None)`
+Start: Dieser Wert gibt den Startpunkt der Sequenz an. Der Standardwert wird als Null (0) betrachtet.
+stop: Dieser Wert gibt den Endpunkt der Sequenz an.
+num: Er gibt die Anzahl der Schritte oder Elemente an, die zwischen dem Start- und Stoppbereich erzeugt werden sollen.
+
+Die Numpy-Methode zeros() in Python erzeugt ein neues Array der angegebenen Form und des angegebenen Typs, wobei alle seine Elemente auf 0 initialisiert werden. Die Funktion gibt dasselbe Array zurück, wo immer sie aufgerufen wird.
+`arr = np.zeros( shape , dtype , order )`
+arr speichert das resultierende Array, das von der Methode zeros() zurückgegeben wird,
+Die Form ist eine Ganzzahl der Folge, die sowohl die Größe als auch die Form des Arrays bestimmt. Wenn die Form als Integer-Zahl angegeben wird, wäre das erzeugte Array ein 1D-Array. Wenn wir hingegen ein Integer-Tupel mit verschiedenen Integer-Werten angeben, erhalten wir ein mehrdimensionales Array,
+dtype oder Datentyp gibt den Datentyp der Array-Elemente an. Standardmäßig ist er auf float eingestellt.
+Order entscheidet, ob das Array nach zeilenmajoriertem (C) oder spaltenmajoriertem (F) Muster/Ordnung im Speicherplatz gespeichert wird.
+
+Die Funktion numpy.where() wird verwendet, um die Array-Elemente basierend auf bestimmten Bedingungen zurückzugeben. 
+`numpy.where(condition,a,b)`
+Bedingung: Die Manipulationsbedingung, die auf das Array angewendet werden soll, muss erwähnt werden.
+a: Wenn die Bedingung erfüllt ist, d. h. die Bedingung ist True, dann liefert die Funktion a.
+b: Wenn die Bedingung nicht erfüllt ist, wird dieser Wert von der Funktion zurückgegeben.
+
+
 ### GitHub
 GitHub ist eine Website und ein Cloud-basierter Dienst, der Entwicklern hilft, ihren Code zu speichern und zu verwalten sowie Änderungen an ihrem Code zu verfolgen und zu kontrollieren. Um genau zu verstehen, was GitHub ist, muss man zwei miteinander verbundene Prinzipien kennen:
 #### Versionsverwaltung:
