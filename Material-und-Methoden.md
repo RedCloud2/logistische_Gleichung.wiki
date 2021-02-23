@@ -135,6 +135,17 @@ map_object ist das iterable Objekt, das von der Methode map() zurückgegeben wir
 
 * reduce(): Die Funktion reduce() ist im Modul functools vorhanden. Diese Funktion nimmt eine Funktion und eine Reihenfolge als Argument an. Die Funktion sollte zwei Argumente akzeptieren. Die Elemente aus der Sequenz werden zusammen mit dem kumulierten Wert an die Funktion übergeben. Das Endergebnis ist ein einzelner Wert.
 
+### Python-Funktionen
+Eine Funktion ist ein Block von Code mit einem Namen.
+Sie kann über ihren Namen aufgerufen werden.
+Der Code innerhalb einer Funktion wird nur ausgeführt, wenn sie aufgerufen wird.
+Eine Funktion kann Daten vom aufrufenden Programm entgegennehmen, sie werden als Funktionsparameter bezeichnet.
+Die Funktionsparameter stehen in Klammern und sind durch ein Komma getrennt. Eine Funktion kann eine beliebige Anzahl von Argumenten annehmen.
+Eine Funktion kann Daten an das aufrufende Programm zurückgeben. Im Gegensatz zu anderen gängigen Programmiersprachen wird bei der Definition von Python-Funktionen der Rückgabetyp nicht angegeben. 
+Es gibt zwei Arten von Funktionen in Python.
+eingebaute Funktionen: Die von der Sprache Python bereitgestellten Funktionen wie print(), len(), str() usw.
+benutzerdefinierte Funktionen: Die Funktionen, die von uns in einem Python-Programm definiert werden.
+Wenn eine Funktion sich selbst aufruft, nennt man sie eine rekursive Funktion. Dieses Szenario wird in der Programmierung als Rekursion bezeichnet.
 
 
 
