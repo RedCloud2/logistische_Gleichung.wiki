@@ -32,7 +32,26 @@ ipywidget ist eine Open-Source-Python-Bibliothek, die dazu dient, verschiedene A
 * Controller (z. B. Spiel-Controller)
 * Layout
 #### **matplotlib**
-Matplotlib ist eine beliebte Python-Bibliothek, die zum Erstellen von Diagrammen verwendet wird. Matplotlib begann als Projekt in den frühen 2000er Jahren, unter anderem um mit Python die elektronischen Signale im Gehirn von Epilepsiepatienten zu visualisieren. Der Schöpfer von Matplotlib, John D. Hunter, war ein Neurobiologe. Er suchte nach einer Möglichkeit, die Plot-Funktionen von MATLAB mit Python zu replizieren. Matplotlib ist nützlich für die Erstellung statischer 2D-Diagramme, die Art von Diagrammen, die in wissenschaftlichen Publikationen und Präsentationen enthalten sind. Fast jeder Plot, der in Microsoft Excel erstellt wird, kann mit Matplotlib erstellt werden. Matplotlib kann auch verwendet werden, um 3D-Diagramme und Animationen zu erstellen.
+Matplotlib ist eine beliebte Python-Bibliothek, die zum Erstellen von Diagrammen verwendet wird. Matplotlib begann als Projekt in den frühen 2000er Jahren, unter anderem um mit Python die elektronischen Signale im Gehirn von Epilepsiepatienten zu visualisieren. Der Schöpfer von Matplotlib, John D. Hunter, war ein Neurobiologe. Er suchte nach einer Möglichkeit, die Plot-Funktionen von MATLAB mit Python zu replizieren. Matplotlib ist nützlich für die Erstellung statischer 2D-Diagramme, die Art von Diagrammen, die in wissenschaftlichen Publikationen und Präsentationen enthalten sind. Fast jeder Plot, der in Microsoft Excel erstellt wird, kann mit Matplotlib erstellt werden. Matplotlib kann auch verwendet werden, um 3D-Diagramme und Animationen zu erstellen. Das Erstellen eines Plots in Matplotlib ist eine einfache Aufgabe und kann mit einer einzigen Codezeile zusammen mit einigen Eingabeparametern erreicht werden. Der folgende Code zeigt, wie man ein einfaches Plotten mit einer einzelnen Figur durchführt.
+`#Importing required libraries 
+import matplotlib.pyplot as plt
+import numpy as np
+ 
+#Create data
+data = np.arange(1,5,1)
+ 
+#Plotting the data:
+plt.plot(data)`
+plt.plot() displays the line plot of input data. 
+
+Die Methode matplotlib subplots() benötigt eine Anzahl von Zeilen und eine Anzahl von Spalten als Eingabeargument und gibt ein Figure-Objekt und ein Achsen-Objekt zurück. Auf jedes Achsenobjekt kann über eine einfache Indizierung zugegriffen werden. Und nachdem Sie die gewünschten Achsen zum Plotten ausgewählt haben, folgt die Prozedur zum Plotten ihrem normalen Verlauf, wie wir es im obigen Code getan haben. 
+`#Importing required libraries
+import matplotlib.pyplot as plt
+ 
+# Creates fig and ax from subplots().
+fig , ax = plt.subplots(nrows = 2, ncols = 2)`
+
+
 
 #### **numpy**
 NumPy ist die am häufigsten verwendete Python-Bibliothek für wissenschaftliche Berechnungen. Sie bietet eine schnelle Python-Oberfläche, verwendet aber unter der Haube das viel schnellere C++ für die Berechnungen. Dies stellt sicher, dass die gute Lesbarkeit und die Python-Funktionen erhalten bleiben, während die eigentliche Berechnung viel schneller ist, als es reiner Python-Code könnte. Um ein Numpy-Array-Objekt zu deklarieren, muss zunächst die Numpy-Bibliothek importiert werden, anschließend ist ein Array mit der Bibliotheksfunktion np.array() zu instanziieren. 
