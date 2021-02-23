@@ -186,4 +186,5 @@ das Kontrollkästchen is_saved dient dazu, den zuletzt gezeichneten Graphen beiz
 
 ## Plotters 
 
+## Animation
 
