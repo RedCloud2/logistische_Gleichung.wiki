@@ -179,4 +179,15 @@ Für r-Werte über 3.57 bricht das Chaos aus, ab diesen Zeitpunkt verändern kle
 
 ![Feigenbaum Diagram](https://upload.wikimedia.org/wikipedia/commons/7/7d/LogisticMap_BifurcationDiagram.png "Feigenbaum")
 
+Die Stellen, an den sich ein Strang des Graphens in zwei Stränge aufteilt, heißen Bifurkationspunkte. Aus dem Diagramm ist zu erkennen, dass der Abstand der Bifurkationspunkte sich verringert. Dieser Abstand verringert sich immer um den Faktor 
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>&#x3B4;</mi>
+  <mo>=</mo>
+  <mn>4</mn>
+  <mo>,</mo>
+  <mn>66920</mn>
+  <mtext>&#xA0;</mtext>
+  <mo>&#x2026;</mo>
+</math>
+.Dieser Faktor wird die Feigenbaum-Konstanten genannt.  
 Die logistische Gleichung wird neben den Einsatz in der Biologie, für die Beschreibung von chaotischen Systemen genutzt.
