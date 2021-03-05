@@ -51,6 +51,10 @@ import matplotlib.pyplot as plt
 # Creates fig and ax from subplots().
 fig , ax = plt.subplots(nrows = 2, ncols = 2)`
 
+Die Animations-Basisklasse von Matplotlib befasst sich mit dem Animationsteil. Sie bietet ein Framework, um das herum die Animationsfunktionalität aufgebaut wird. Es gibt zwei Hauptschnittstellen, mit denen dies erreicht wird:
+FuncAnimation erzeugt eine Animation durch den wiederholten Aufruf einer Funktion func.
+ArtistAnimation: Animation unter Verwendung einer festen Menge von Artist-Objekten.
+Von den beiden ist FuncAnimation jedoch die am bequemsten zu verwendende. Sie können mehr darüber in der Dokumentation lesen, da wir uns nur mit dem Werkzeug FuncAnimation beschäftigen werden.
 
 
 #### **numpy**
