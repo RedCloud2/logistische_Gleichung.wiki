@@ -181,10 +181,15 @@ das Kontrollkästchen is_saved dient dazu, den zuletzt gezeichneten Graphen beiz
 
 ## Die Programmierung der mathematischen Formeln
 ### Die logistische Gleichung 
-### Die Fix-Punkte 
+Die Funktion benötigt drei Parameter und zwar die r-Rate, den Startwert und die Anzahl der Iterationen. Der Parameter für die Anzahl der Iterationen ist auf 250 festgelegt, kann aber geändert werden, um die Anzahl der zurückgegebenen x-Werte zu erhöhen oder zu verringern. Die Funktion gibt eine Liste zurück, die alle x-Werte für einen bestimmten r- und x0-Wert enthält. 
+### Die Fix-Punkte
+Die Function findet die periodischen Bahnen der logistischen Gleichung so, dass n Iterationen der Gleichung, die mit einem Anfangswert x beginnen, zu diesem Wert zurückkehren.  Die Schlüsselidee für diese Funktion ist, dass es periodische, aber instabile Bahnen für Werte des logistischen Parameters r im chaotischen Bereich gibt. 
 ### Der Lypunov-Exponent 
 
 ## Plotters 
+die Funktion plot_lg zeichnet die ergebnisliste der Funktion logstic_equation und zeigt die liste der festpunkte für die eingegebenen r- und x0-Werte an. die Funktion ist dynamisch, d.h. wenn die r- und x0-Parameter über die erstellten Widgets geändert werden, wird ein neuer Plot mit den neu berechneten Werten zurückgegeben. die Funktion kann auch den zuletzt gezeichneten Graphen durch ankreuzen des Feldes is_saved speichern, um ihn mit dem neuen Ergebnisplot zu vergleichen. 
+die Funktion plot_cobweb wird verwendet, um das Verhalten einer iterierten Funktion zu visualisieren. Das heißt, die Folge von Werten, die man erhält, wenn man xn+1=f(xn) setzt, beginnend bei einem Wert x0. Der Plot kann stabiles, zyklisches oder chaotisches Verhalten als Konvergenz zu einem Punkt, einem sich wiederholenden Rechteck oder durch Füllen der Ebene mit sich nicht wiederholenden Liniensegmenten zeigen. Die Funktion ist auch dynamisch, d.h. durch die Verwendung der Widgets kann die resultierende Darstellung verändert werden.
+Die Funktion bifraction_diagram() zeichnet die Fixpunkte, die sich für jeden Wert von r von 0 bis 4 ergeben. Die Anzahl der Iterationen kann je nach gewünschter Genauigkeit des Bifraktionsdiagramms eingestellt werden. Mit Hilfe der Widgets können die Fixpunkte eines bestimmten Wertes von r als rote Punkte im Diagramm erscheinen. 
 
 ## Animation
 
